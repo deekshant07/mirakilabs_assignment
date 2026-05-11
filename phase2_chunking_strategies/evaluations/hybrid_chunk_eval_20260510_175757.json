@@ -1,0 +1,3540 @@
+{
+  "saved_at": "2026-05-10T18:13:13.895495",
+  "evaluation_method": "hybrid_two_stage",
+  "model": "gemini-2.5-flash",
+  "strategies": [
+    "naive_medium",
+    "naive_small",
+    "naive_large"
+  ],
+  "questions_evaluated": 15,
+  "results": [
+    {
+      "question_id": 0,
+      "question": "What is the Model Context Protocol (MCP) and what problem does it solve for AI applications?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Provides a direct definition of MCP and its purpose, which implies the problem it solves, but cuts off a sentence about security."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Clearly defines MCP and explicitly states the problem it solves for both users and developers, using a helpful analogy."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Defines MCP and its core function of standardizing context provision, addressing the problem of disparate connections."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "high",
+              "note": "Explains MCP's architecture and design principles that contribute to solving integration complexity and defining what it is."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Describes MCP's architecture and participants, contributing to understanding 'what it is' but less on the problem it solves."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Focuses on the specific 'sampling' feature, which is too granular for the general question about what MCP is and the problem it solves."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Describes the future roadmap of MCP, which is not relevant to its current definition or the problem it solves."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Explains MCP servers and the 'tools' building block, contributing to understanding MCP's capabilities, but cuts off an example."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Describes MCP's architecture, communication protocols, and components, which helps define what it is, but cuts off an enum definition."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "Focuses on the specific 'tools' feature, which is too granular for the general question about what MCP is and the problem it solves."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 3,
+            "avg_signal_pct": 55,
+            "high_useful_count": 4,
+            "assessment": "This strategy provided several highly relevant chunks that directly define MCP and the problem it solves. However, about half the chunks were too specific or off-topic, lowering the overall signal percentage."
+          },
+          "_relevant_words": 2143,
+          "_noise_words": 1830
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Clearly defines MCP as a universal adapter for AI applications and explains the problem it solves by standardizing connections to data and tools."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Defines MCP as an open protocol for seamless LLM integration with external data/tools, solving the problem of non-standardized context provision."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Explains MCP as a USB-C for AI applications, standardizing how models connect to data sources and tools, thus solving integration complexity."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Describes MCP's client-host-server architecture, which enables secure and isolated AI integration across applications, addressing integration challenges."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Provides an overview of MCP's scope and core concepts, focusing on its role as a protocol for context exchange, implicitly solving disparate context handling."
+            },
+            "6": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Explains how MCP standardizes LLM sampling requests, solving the problem of controlled and secure AI capability leverage for servers without direct API keys."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Describes MCP servers and their building blocks (tools, resources, prompts), which are key to understanding MCP's functionality in exposing capabilities to AI applications."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Details how MCP allows servers to expose tools for LLM invocation, standardizing AI interaction with external systems and solving custom integration needs."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "States that MCP standardizes context and tool integration for AI applications, listing key features and security principles that address integration and trust concerns."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Describes MCP's flexible architecture for seamless communication between LLM applications and integrations, solving the problem of disparate communication methods."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 5,
+            "avg_signal_pct": 89,
+            "high_useful_count": 10,
+            "assessment": "The NAIVE_SMALL strategy provided consistently high-quality chunks that directly addressed both parts of the question. While several chunks were cut mid-sentence, the essential information for defining MCP and its problem-solving aspect was always present."
+          },
+          "_relevant_words": 1880,
+          "_noise_words": 217
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk provides a clear definition of MCP, its purpose, how it works (JSON-RPC, client-host-server), and the problem it solves regarding integration and context."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk defines MCP, uses the USB-C analogy, and explicitly details the problem it solves for both users and developers regarding custom connections and data access."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "This chunk defines MCP as an open protocol for standardizing context provision to LLMs, using the USB-C analogy, and lists its key benefits."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk describes MCP's client-host-server architecture, its JSON-RPC foundation, and design principles that address integration, security, and composability problems."
+            },
+            "5": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk details MCP's scope, participants (host, client, server), and layers (data, transport), explaining its core structure for context exchange, but cuts off mid-sentence."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "This chunk focuses specifically on 'sampling' as an MCP feature, explaining how it works and the problem it solves for LLM generations, rather than the overall protocol definition."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "This chunk discusses the future roadmap and development priorities of MCP, which is not directly relevant to its current definition or the core problem it solves."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk explains how MCP servers provide functionality through tools and resources, detailing their purpose and operations, which directly answers how MCP works, but cuts off mid-sentence."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk provides a detailed technical overview of MCP's architecture, protocol, transport layers, message types, and connection lifecycle, explaining how it enables seamless communication."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "This chunk focuses specifically on 'tools' as an MCP feature, explaining how they enable models to interact with external systems, rather than the overall protocol definition, and cuts off mid-sentence."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 3,
+            "avg_signal_pct": 75,
+            "high_useful_count": 7,
+            "assessment": "This strategy provided several highly useful chunks that clearly define MCP and the core problem it solves for AI applications, often using effective analogies. However, some chunks were less focused, delving into specific features or future roadmaps rather than the fundamental definition and problem statement."
+          },
+          "_relevant_words": 4859,
+          "_noise_words": 1524
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_SMALL",
+          "2nd": "NAIVE_LARGE",
+          "3rd": "NAIVE_MEDIUM"
+        },
+        "reasoning": "NAIVE_SMALL provided the most focused and efficient retrieval, boasting an exceptional average signal percentage of 89% and the lowest total noise words. While it had more mid-sentence cuts, the analysis confirmed that essential information for the core question was always present. NAIVE_LARGE offered a high volume of relevant words but also introduced more noise and less focused chunks, while NAIVE_MEDIUM performed poorly with a low signal-to-noise ratio and numerous irrelevant chunks.",
+        "key_insight": "The deciding factor was NAIVE_SMALL's superior relevant-word density and consistently high signal percentage across all chunks, which ensures the LLM receives highly pertinent information with minimal distraction, despite some non-critical mid-sentence cuts."
+      }
+    },
+    {
+      "question_id": 1,
+      "question": "What are the three MCP primitives (resources, tools, prompts) and when should I use each?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk directly defines all three MCP primitives (Prompts, Resources, Tools) and clearly explains when each should be used."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "This chunk focuses on SDK features like completions and elicitation, mentioning primitives but not defining them or explaining their general usage."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "This chunk discusses prompt management functionality within an SDK, which is not relevant to defining the prompt primitive or its usage."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "This chunk also discusses prompt management functionality within an SDK, irrelevant to the definition or usage of the prompt primitive."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 75,
+              "useful": "high",
+              "note": "This chunk provides a detailed definition of Prompts and explains their user-controlled interaction model, including examples of when to use them."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 75,
+              "useful": "high",
+              "note": "This chunk further defines Prompts as reusable templates and elaborates on their user-controlled nature and various UI patterns for invocation."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "medium",
+              "note": "This chunk provides an example workflow showing how prompts and resources are used in practice, implicitly illustrating their 'when to use' aspect without explicit definitions."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 75,
+              "useful": "high",
+              "note": "This chunk provides a detailed definition of Resources and explains their application-driven interaction model, including various scenarios for their use."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk shows SDK examples for listing tools and resources but does not define the primitives or explain when to use them."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk provides SDK code examples for implementing resources and prompts, but it does not define the primitives or explain their general usage."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 38,
+            "high_useful_count": 4,
+            "assessment": "This strategy yielded a few highly relevant chunks that directly answer the question, especially Chunk 1 which provides a concise overview. Other chunks provided more detail on specific primitives or were largely irrelevant SDK examples."
+          },
+          "_relevant_words": 1255,
+          "_noise_words": 1535
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "This chunk lists methods for tools, resources, and prompts, and defines the structure of MCPTool and MCPResource, confirming their existence as primitives."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "This chunk shows how a client session manages prompts, resources, and tools, but does not define them or explain their use cases."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk explicitly defines the three MCP primitives (Tools, Resources, Prompts) and provides clear use cases for each."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk defines the three primitives and provides a control hierarchy with examples for when each should be used."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "This chunk focuses on client usage for completion suggestions for prompt arguments and resource templates, not the core definitions or general use cases."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "This chunk details the internal management of prompts within a server, rather than defining the primitive or its general usage."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "medium",
+              "note": "This chunk provides code examples of interacting with tools and resources, demonstrating practical usage but not high-level definitions."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk describes the functionality of an Inspector tool for each primitive, implicitly defining their purpose and when they are used."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Similar to Chunk 6, this chunk focuses on the internal management of prompts and does not define the primitive or its general usage."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "This chunk provides good definitions and detailed use cases for Resources and Prompts, though it covers Tools less extensively."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 54,
+            "high_useful_count": 4,
+            "assessment": "This strategy yielded several highly relevant chunks that directly define the MCP primitives and explain their usage. The code-focused chunks were less useful for the high-level question, but the documentation chunks were excellent."
+          },
+          "_relevant_words": 910,
+          "_noise_words": 697
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk perfectly defines the three MCP primitives, their control, and provides examples for when to use each."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "The vast majority of this chunk is about SDK examples; only a small table at the very end defines the primitives."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "This chunk focuses on the implementation details of a prompt manager, not the high-level definition or usage of the prompt primitive."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Similar to chunk 3, this chunk details prompt management functionality rather than the primitive definition or its use cases."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk provides a comprehensive definition of prompts, their user interaction model (when to use), and capabilities."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "This chunk provides an example of how prompts and resources are used together in a multi-server scenario, illustrating their application but not directly defining them."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk provides a comprehensive definition of resources, their application-driven interaction model (when to use), and capabilities."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Similar to chunk 2, most of this chunk covers SDK client features, with only a small table at the end defining the primitives."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk is a code example showing how to define resources and prompts, but does not explain their general definition or when to use them."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk provides a comprehensive definition of tools, their model-controlled interaction model (when to use), and capabilities."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 52,
+            "high_useful_count": 5,
+            "assessment": "The NAIVE_LARGE strategy successfully retrieved several highly relevant chunks that directly answer the question, particularly Chunk 1 for an overview and Chunks 5, 7, and 10 for detailed explanations of each primitive and its usage. However, it also included several large chunks with low signal percentage, indicating a need for better filtering or ranking for conciseness."
+          },
+          "_relevant_words": 2840,
+          "_noise_words": 1907
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_LARGE",
+          "2nd": "NAIVE_SMALL",
+          "3rd": "NAIVE_MEDIUM"
+        },
+        "reasoning": "NAIVE_LARGE is best because it provides the most comprehensive and detailed definitions and usage scenarios for all three MCP primitives (Prompts, Resources, Tools) through multiple high-signal chunks. While it includes more total noise words, its superior relevant-to-noise ratio and the depth of its relevant content ensure the LLM receives the most complete answer. NAIVE_SMALL is a close second, offering high efficiency with less noise, but potentially sacrificing some detail for the 'Tools' primitive.",
+        "key_insight": "The deciding factor was the completeness and depth of information provided for all three primitives, especially regarding their detailed usage scenarios, which NAIVE_LARGE delivered most comprehensively despite having more absolute noise."
+      }
+    },
+    {
+      "question_id": 2,
+      "question": "How do I create my first MCP server using FastMCP?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "high",
+              "note": "Provides a direct example of creating and running a FastMCP server, along with configuration options and advanced mounting."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Offers a concise example of creating and running a basic FastMCP server with different configuration options."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Demonstrates FastMCP server instantiation and adding tools/resources, but omits the server running command."
+            },
+            "4": {
+              "cut_mid_answer": true,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Provides a minimal example of FastMCP server instantiation and a tool, but lacks the server running command."
+            },
+            "5": {
+              "cut_mid_answer": true,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Illustrates FastMCP server creation and adding tools/resources, but does not include the command to run the server."
+            },
+            "6": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Demonstrates FastMCP server instantiation and adding various features, but the 'mcp.run()' command is not present in the code snippet."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "low",
+              "note": "Shows FastMCP server instantiation for an image example, but does not include the command to run the server."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "low",
+              "note": "Illustrates FastMCP server creation with a specific desktop resource example, but lacks the server running command."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "Demonstrates FastMCP server instantiation for an LLM sampling example, but does not include the command to run the server."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Explains how to run an existing FastMCP server using a command-line utility and specifies available transports."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 7,
+            "avg_signal_pct": 54,
+            "high_useful_count": 2,
+            "assessment": "The strategy provides a few highly relevant chunks that directly show how to create and run a FastMCP server. However, a significant number of chunks only show server instantiation without the crucial 'mcp.run()' command, making them incomplete for the question."
+          },
+          "_relevant_words": 644,
+          "_noise_words": 417
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Provides a basic example for creating and running a FastMCP server, but also includes more advanced Starlette mounting which is less relevant for a 'first' server."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Provides a concise and complete example for creating and running a basic FastMCP server with a tool."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "medium",
+              "note": "Shows how to create a FastMCP server and define tools, resources, and prompts, but omits the server execution command."
+            },
+            "4": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "low",
+              "note": "Demonstrates creating a FastMCP server and adding a tool, but lacks the instructions for running the server."
+            },
+            "5": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "low",
+              "note": "Shows how to initialize a FastMCP server and add tools and resources, but does not include instructions on how to run it."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Offers a complete quickstart example for creating a FastMCP server with tools, resources, and prompts, including the command to run it."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Includes installation instructions, a full quickstart example for creating a FastMCP server with components, and commands to run and test it."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "low",
+              "note": "Demonstrates creating a FastMCP server with a specific image handling tool, but does not show how to run the server."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 60,
+              "useful": "low",
+              "note": "Shows how to create a FastMCP server and define specific resources and tools, but lacks the server execution command."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "low",
+              "note": "Illustrates creating a FastMCP server with a tool for LLM sampling, but does not provide instructions on how to run the server."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 6,
+            "avg_signal_pct": 74,
+            "high_useful_count": 3,
+            "assessment": "The strategy provides several relevant chunks, with some offering complete examples for creating and running a FastMCP server. However, a significant number of chunks are incomplete, showing server definition but omitting the crucial execution step, which reduces their overall usefulness for a 'first server' guide."
+          },
+          "_relevant_words": 716,
+          "_noise_words": 214
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Provides a complete example of importing, instantiating, adding a tool, and running a FastMCP server."
+            },
+            "2": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "medium",
+              "note": "Shows how to import and instantiate FastMCP and add tools/resources/prompts, but omits the server running command."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "medium",
+              "note": "Demonstrates importing FastMCP, instantiating a server, and adding a tool, but lacks the command to run the server."
+            },
+            "4": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "medium",
+              "note": "Illustrates importing FastMCP, creating a server instance, and defining tools and resources, but does not include the server execution command."
+            },
+            "5": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "medium",
+              "note": "Shows how to import FastMCP, create a server, and add various components (tools, resources, prompts), but the `mcp.run()` command is absent from the script."
+            },
+            "6": {
+              "cut_mid_answer": true,
+              "signal_pct": 70,
+              "useful": "low",
+              "note": "Demonstrates importing FastMCP and creating a server with a specific image handling tool, but lacks the server running command and focuses on a niche feature."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 70,
+              "useful": "low",
+              "note": "Shows how to import FastMCP and create a server with a specific desktop resource and a tool, but omits the server execution command."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 60,
+              "useful": "low",
+              "note": "Imports FastMCP and creates a server instance, but the bulk of the chunk describes an advanced LLM sampling tool and lacks the server running command."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "This chunk is a utility script for running existing example servers, not a direct example of how to create a new FastMCP server."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 60,
+              "useful": "low",
+              "note": "Imports FastMCP and creates a server instance, but the primary content is an advanced tool demonstrating progress reporting, and it lacks the server running command."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 8,
+            "avg_signal_pct": 71,
+            "high_useful_count": 1,
+            "assessment": "The strategy provided one highly useful chunk that fully demonstrates creating and running a FastMCP server. However, most other chunks were only partially useful, showing server instantiation and feature addition but consistently missing the crucial `mcp.run()` command, leading to many cut-off answers."
+          },
+          "_relevant_words": 473,
+          "_noise_words": 215
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_SMALL",
+          "2nd": "NAIVE_LARGE",
+          "3rd": "NAIVE_MEDIUM"
+        },
+        "reasoning": "NAIVE_SMALL is superior due to its excellent relevant-words-to-noise-words ratio and the highest number of 'high useful' chunks that provide complete, runnable examples for creating a FastMCP server. While other strategies also contain complete examples, they are either fewer in number or accompanied by significantly more noise and incomplete snippets, making them less efficient for the LLM.",
+        "key_insight": "The decisive factor was NAIVE_SMALL's ability to consistently provide multiple complete, actionable examples (create AND run the server) with high signal density, which is crucial for a 'first server' guide."
+      }
+    },
+    {
+      "question_id": 3,
+      "question": "How do I define a tool with input schema in my FastMCP server?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk directly shows how to define a tool with a type-hinted input parameter, which forms the input schema."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "high",
+              "note": "This chunk provides multiple examples of defining tools with type-hinted input parameters, clearly demonstrating input schema definition, though it also contains irrelevant sections."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "medium",
+              "note": "This chunk describes the internal `ToolManager` and mentions `parameters: dict[str, Any]` as the JSON schema for tool parameters, explaining how the schema is stored and generated from functions."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "This chunk shows a tool definition with a type-hinted input parameter, but also includes irrelevant resource and prompt definitions."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk details the `Tool` class, explicitly stating that `parameters` holds the JSON schema and showing how `func_metadata` generates this schema from the function's arguments."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk provides a clear example of defining a tool with a type-hinted input parameter, directly answering the question."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "This chunk shows a tool definition with a type-hinted input parameter, including a default value, but much of the chunk is about server configuration."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "This chunk focuses on resources, prompts, and completions, with no examples of defining tools or their input schemas."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes the internal structure of the FastMCP server and its settings, not how to define tools with input schemas."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "This chunk describes what an `inputSchema` is in the MCP protocol response, but not how to define it in FastMCP server code."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 56,
+            "high_useful_count": 4,
+            "assessment": "This strategy yielded several highly useful chunks that directly demonstrate defining tools with input schemas using type hints. The underlying mechanism of schema generation is also well-covered, though some chunks contained significant irrelevant content."
+          },
+          "_relevant_words": 1057,
+          "_noise_words": 1216
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk directly shows how to define a tool with an input parameter using a type hint in the function signature."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 80,
+              "useful": "high",
+              "note": "This chunk provides multiple examples of defining tools with various input parameters using type hints, demonstrating the core mechanism."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "medium",
+              "note": "This chunk explains the internal `ToolManager` and `add_tool` method, mentioning `tool.parameters` as the JSON schema for tool parameters, which is relevant to how the schema is handled internally."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "This chunk shows another example of defining a tool with an input parameter, but also includes less relevant resource and prompt definitions."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk discusses server settings and internal types, with only a passing mention of 'tool settings' and `MCPTool`, making it largely irrelevant to defining input schemas."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "This chunk shows that `list_tools` returns `MCPTool` objects which include `inputSchema=info.parameters`, confirming the internal representation of the input schema."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "medium",
+              "note": "This chunk explains the general concept of schema-defined interfaces for MCP tools and provides a JSON example of an `inputSchema`, which illustrates the desired output format."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk defines the internal `Tool` class, explicitly stating that `parameters` holds the 'JSON schema for tool parameters' and how it's derived `from_function`."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "This chunk demonstrates calling a tool with arguments, which implies an input schema exists, but does not show how to define the schema itself."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk provides another clear example of defining a tool with an input parameter using a type hint in the function signature."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 65,
+            "high_useful_count": 5,
+            "assessment": "This strategy yielded several highly relevant chunks that directly demonstrate defining tool input schemas using Python type hints. The internal mechanism for generating and storing these schemas is also well-covered."
+          },
+          "_relevant_words": 906,
+          "_noise_words": 528
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk provides a direct example of defining a tool with a typed input parameter, which FastMCP uses to infer the input schema."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "This chunk describes the ToolManager and its add_tool method, which internally handles tool creation, but doesn't directly show how to define the input schema in user code."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 80,
+              "useful": "high",
+              "note": "This chunk offers another example of defining a tool with a typed input parameter, reinforcing the pattern for input schema definition."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk is highly relevant, explaining that the Tool class stores parameters as JSON schema and how Tool.from_function derives this schema from Python function type hints using Pydantic."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk provides another clear example of defining a tool with a typed input parameter, including how a Context object is handled."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "This chunk shows a simple tool definition with a typed input parameter and a default value, demonstrating how FastMCP infers the schema."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk focuses on resources, prompts, and completions, which are not directly related to defining tool input schemas."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "This large chunk defines the FastMCP server itself and its settings, mentioning tool management but not the specific syntax for defining tool input schemas in user code."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "This chunk from the MCP specification explains the concept of 'inputSchema' as JSON schema for tools, providing context on what FastMCP generates, but not the Python code itself."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk provides a concise example of defining a tool with multiple typed input parameters, directly showing how the input schema is specified."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 67,
+            "high_useful_count": 6,
+            "assessment": "This strategy provided multiple direct examples of defining tools with type-hinted parameters, which is how FastMCP infers the input schema. Chunk 4 was particularly useful for explaining the underlying mechanism of schema generation."
+          },
+          "_relevant_words": 1348,
+          "_noise_words": 1382
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_SMALL",
+          "2nd": "NAIVE_LARGE",
+          "3rd": "NAIVE_MEDIUM"
+        },
+        "reasoning": "NAIVE_SMALL is ranked first due to its superior relevant-words-to-noise-words ratio (1.72), providing a focused and efficient retrieval. It delivers multiple clear examples of defining tools with type hints and adequately explains the underlying schema generation mechanism, without overwhelming the LLM with irrelevant content. NAIVE_LARGE, while having the most relevant words and a strong explanation of the mechanism, is heavily penalized by its high noise word count, making it less efficient.",
+        "key_insight": "The deciding factor was the balance between providing comprehensive relevant information and minimizing noise. NAIVE_SMALL achieved this balance best, ensuring the LLM receives sufficient signal with minimal distraction."
+      }
+    },
+    {
+      "question_id": 4,
+      "question": "How do I build a custom MCP client that connects to MCP servers?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Describes how to connect Claude (an existing client) to remote MCP servers using Custom Connectors, not how to build a custom client."
+            },
+            "2": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Provides a Python tutorial with code examples for building an MCP client and connecting to a server, but the core logic is cut off."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "States that SDKs are available for building MCP clients that can connect to any MCP server and encourages building a client."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Provides a code snippet for building and running an MCP server, which is irrelevant to building a client."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Continues the discussion on managing connections within Claude and server best practices, not building a custom client."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Explains the client-host-server architecture of MCP, defining the role and characteristics of an MCP client, which is foundational context."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Lists and describes various existing MCP clients and their features, but not how to build a custom one."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Details steps for connecting Claude to a remote MCP server via custom connectors, not building a custom client."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Explains core conceptual features of MCP clients, such as sampling and their interaction with hosts and servers, providing useful background."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Defines the MCP client within the overall architecture and its relationship with the host and server, offering conceptual understanding."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 1,
+            "avg_signal_pct": 37,
+            "high_useful_count": 2,
+            "assessment": "This strategy yielded one highly relevant chunk with direct instructions for building a client, though it was cut off. Several other chunks provide useful architectural context, but many are irrelevant, focusing on using existing clients or server-side code."
+          },
+          "_relevant_words": 1284,
+          "_noise_words": 2153
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "This chunk focuses on connecting Claude (an existing client) to remote MCP servers using custom connectors, not building a custom MCP client from scratch."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk directly states that SDKs are available for building MCP clients and servers, and encourages visiting SDK pages for instructions and examples."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk provides concrete Python code examples for connecting a client to an MCP server using `ClientSession` and listing tools."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "This chunk provides code for building and running an MCP server, which is irrelevant to building a client."
+            },
+            "5": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk is a quickstart guide for building an MCP client, covering system requirements and environment setup, but it cuts off before the main client structure."
+            },
+            "6": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk continues the client quickstart, providing Python code for the basic client structure and the method to connect to an MCP server, but it cuts off mid-tutorial."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "medium",
+              "note": "This chunk describes the architectural role and responsibilities of MCP clients within the client-host-server model, providing conceptual understanding but not building instructions."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "This chunk describes existing MCP clients and their features, but does not provide guidance on how to build a custom client."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "This chunk discusses best practices for using remote MCP servers with Claude and managing connectors, which is not about building a custom client."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "This chunk provides a Python utility for creating an HTTP client with various configurations, which could be a component of a custom MCP client's transport layer."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 2,
+            "avg_signal_pct": 49,
+            "high_useful_count": 4,
+            "assessment": "The strategy provided several highly useful chunks with direct instructions and code examples for building an MCP client, but also included many irrelevant chunks. Two key instructional chunks were cut mid-answer, indicating a potential issue with chunk boundaries for tutorials."
+          },
+          "_relevant_words": 944,
+          "_noise_words": 870
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Describes how to connect an existing client (Claude) to a remote MCP server using Custom Connectors, not how to build a custom client."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Provides a detailed Python tutorial for building a custom MCP client that connects to MCP servers."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 75,
+              "useful": "medium",
+              "note": "States that official SDKs are available for building MCP clients and lists supported languages, but lacks implementation details."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Focuses on configuring and running an MCP server, not building a client."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Continues the discussion from Chunk 1 about managing remote MCP server connections within an existing client (Claude)."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Explains the conceptual role and responsibilities of MCP clients within the overall client-host-server architecture."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Lists and describes features of various existing MCP clients, but does not explain how to build a custom one."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 65,
+              "useful": "medium",
+              "note": "Details core features like sampling and roots that MCP clients can provide, which is relevant for designing a custom client."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 55,
+              "useful": "medium",
+              "note": "Explains the MCP architecture, the role of clients, and the data/transport layers, which is foundational for building a client."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Offers a Python utility for creating HTTP clients, which could be used by an MCP client for network communication."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 38,
+            "high_useful_count": 1,
+            "assessment": "This strategy yielded one highly relevant chunk with a step-by-step tutorial for building a custom client. The remaining chunks provided conceptual background or described existing clients, resulting in a low average signal percentage for direct 'how-to-build' instructions."
+          },
+          "_relevant_words": 2420,
+          "_noise_words": 3117
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_LARGE",
+          "2nd": "NAIVE_SMALL",
+          "3rd": "NAIVE_MEDIUM"
+        },
+        "reasoning": "NAIVE_LARGE is superior because it successfully delivers the complete, high-signal tutorial for building a client without any critical cut-offs, despite having the highest total noise. Both NAIVE_SMALL and NAIVE_MEDIUM suffer from critical 'cut_mid_answer' issues on their most relevant instructional chunks, rendering them incomplete for a 'how-to' question. NAIVE_SMALL ranks above NAIVE_MEDIUM due to its better relevant word density and lower total noise, even with multiple cuts.",
+        "key_insight": "The ability to deliver the complete, high-signal answer without critical cut-offs (cut_mid_answer=false on instructional content) is paramount for 'how-to' questions, outweighing higher overall noise when the core solution is fully present."
+      }
+    },
+    {
+      "question_id": 5,
+      "question": "What transport options does MCP support (stdio and HTTP) and when should I use each?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Describes stdio transport implementation details but lacks explicit mention of other transports or use cases."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Clearly defines both stdio and Streamable HTTP transports and their operational mechanisms."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Explicitly lists both stdio and Streamable HTTP transports with clear use cases for each."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "low",
+              "note": "Mentions stdio and SSE as transport options with a code example for stdio, but lacks detailed explanations or use cases."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "low",
+              "note": "Mentions stdio and SSE as transport options with a code example for stdio, but lacks detailed explanations or use cases."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Discusses backward compatibility for HTTP transports and custom transports, which is tangential to the main question."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Describes Streamable HTTP client transport implementation details but lacks explicit mention of other transports or use cases."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Describes Streamable HTTP server transport implementation details but lacks explicit mention of other transports or use cases."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Focuses on security, debugging, and backward compatibility for HTTP transports, which is tangential to the main question."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Explains the deprecation of standalone SSE in favor of Streamable HTTP and discusses custom transports, with some use cases for the deprecated SSE."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 47,
+            "high_useful_count": 2,
+            "assessment": "This strategy successfully identified two highly relevant chunks that directly answer both parts of the question regarding MCP transport options and their use cases. The remaining chunks provided either implementation details or tangential information, leading to a moderate average signal percentage."
+          },
+          "_relevant_words": 1660,
+          "_noise_words": 1607
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": true,
+              "signal_pct": 85,
+              "useful": "medium",
+              "note": "Describes stdio transport implementation but lacks explicit use-case guidance."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Clearly identifies stdio and Streamable HTTP as transports and provides basic usage context for stdio."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 65,
+              "useful": "medium",
+              "note": "Mentions stdio and SSE (HTTP) as transport options and shows example usage, implying stdio as default."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "high",
+              "note": "Clearly identifies stdio and Streamable HTTP transports and provides explicit use-case guidance for stdio."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 65,
+              "useful": "medium",
+              "note": "Mentions stdio and SSE (HTTP) as transport options and shows example usage, implying stdio as default."
+            },
+            "6": {
+              "cut_mid_answer": true,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Explicitly defines stdio transport and provides a detailed list of use cases for it."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Explicitly defines Streamable HTTP transport and provides a detailed list of use cases for it."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Mentions Streamable HTTP and custom transports but focuses on client compatibility and general custom transport implementation rather than specific use cases."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 75,
+              "useful": "medium",
+              "note": "Describes Streamable HTTP transport, highlighting its ability to handle multiple client connections and use of HTTP POST/GET/SSE."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 85,
+              "useful": "medium",
+              "note": "Describes the StreamableHTTP client transport implementation details, but lacks explicit use-case guidance."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 4,
+            "avg_signal_pct": 71,
+            "high_useful_count": 4,
+            "assessment": "This strategy provided several highly relevant chunks that explicitly named the transport options (stdio and Streamable HTTP/SSE) and detailed their respective use cases. While some chunks were implementation-focused or contained less relevant information, the core answer regarding transport types and their appropriate scenarios was well-covered."
+          },
+          "_relevant_words": 1409,
+          "_noise_words": 557
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details the stdio transport implementation and usage."
+            },
+            "2": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Defines both stdio and Streamable HTTP transports, detailing their mechanisms and security, but is cut off at the end."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Clearly defines stdio and Streamable HTTP transports, providing explicit use cases for each."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "low",
+              "note": "Mentions stdio and SSE transports in the context of an example server, showing stdio client usage."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "low",
+              "note": "Mentions stdio and SSE transports in the context of an example server, showing stdio client usage."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 55,
+              "useful": "medium",
+              "note": "Discusses client compatibility with older HTTP transports and the concept of custom transports."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details the Streamable HTTP client transport implementation, including SSE and session handling, but is cut off mid-sentence."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details the Streamable HTTP server transport implementation, including session management and event streaming, but is cut off mid-sentence."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 65,
+              "useful": "medium",
+              "note": "Discusses deprecated SSE transport, custom transports, and backwards compatibility for HTTP-based transports."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "low",
+              "note": "Mentions stdio and SSE transports in the context of an example server, showing stdio client usage."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 3,
+            "avg_signal_pct": 70,
+            "high_useful_count": 5,
+            "assessment": "This strategy provided several highly relevant chunks that directly answer the question about MCP's transport options and their use cases. However, three chunks were cut off mid-sentence, and several example-focused chunks had low signal percentage."
+          },
+          "_relevant_words": 4207,
+          "_noise_words": 812
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_MEDIUM",
+          "2nd": "NAIVE_SMALL",
+          "3rd": "NAIVE_LARGE"
+        },
+        "reasoning": "NAIVE_MEDIUM is ranked first because it successfully delivers the core answer without any critical 'cut_mid_answer' failures on its high-signal chunks, ensuring the complete information is available. While it has a lower average signal percentage and more noise overall, the integrity of the key answer segments is preserved. NAIVE_SMALL and NAIVE_LARGE, despite having better relevant-to-noise ratios and higher overall relevant word counts, suffer from multiple 'cut_mid_answer' instances on high-signal, highly useful chunks, which critically compromises the completeness of the answer.",
+        "key_insight": "The absence of 'cut_mid_answer' on high-signal, useful chunks is the deciding factor, as it guarantees the completeness of the core answer, which an LLM cannot infer from fragmented information."
+      }
+    },
+    {
+      "question_id": 6,
+      "question": "What are security best practices for MCP servers?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "medium",
+              "note": "Provides some security considerations for using remote MCP servers, but much of the chunk is about general usage and features."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 55,
+              "useful": "high",
+              "note": "Offers detailed security considerations for implementing MCP transport, covering authentication, data, and network security."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Details security considerations, attacks, and mitigations, particularly focusing on the 'Confused Deputy Problem' in MCP proxy servers."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Outlines general security principles and implementation guidelines for MCP, emphasizing consent, data privacy, tool safety, and LLM sampling controls."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Describes the MCP architecture and design principles, with only a few mentions of how the host enforces security boundaries, not direct server best practices."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "low",
+              "note": "Outlines future roadmap items related to authentication and security, including plans for guides and best practices, but does not provide the practices themselves."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Presents code snippets demonstrating the implementation of authentication and authorization middleware and routes within an MCP server."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "A changelog entry that mentions clarification of security best practices and changes related to MCP server classification as OAuth Resource Servers."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details numerous security best practices for authorization, including token validation, secure storage, communication security (HTTPS), PKCE, and redirect URI validation."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Presents a code example for setting up an MCP resource server that provides protected resource metadata and validates tokens via an authorization server."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 61,
+            "high_useful_count": 6,
+            "assessment": "This strategy yielded several highly useful chunks that directly address security best practices for MCP servers, particularly regarding transport, authorization, and specific vulnerabilities. Some chunks were less direct, focusing on architectural design or future roadmap items rather than current actionable practices."
+          },
+          "_relevant_words": 1960,
+          "_noise_words": 1310
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Discusses security considerations for *using* remote MCP servers, focusing on client-side verification and permissions, rather than server implementation."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "high",
+              "note": "Offers detailed security considerations for MCP transport implementation, including authentication, data, and network security measures for servers."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Mentions future plans for secure deployment guides, fine-grained authorization, and enterprise authorization, but does not list current best practices directly."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 80,
+              "useful": "high",
+              "note": "Outlines security principles for data privacy, tool safety, and LLM sampling controls, along with general implementation guidelines for server security."
+            },
+            "5": {
+              "cut_mid_answer": true,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Primarily describes the MCP architecture and roles, with only high-level mentions of security boundaries and host responsibilities, not server best practices."
+            },
+            "6": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Introduces a document on MCP security considerations and identifies the 'Confused Deputy Problem' for proxy servers, but cuts off before detailing mitigations."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "high",
+              "note": "Details specific security best practices for MCP servers implementing Streamable HTTP transport, including Origin header validation and binding to localhost."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Explains that MCP servers can implement OAuth 2.1 for authentication as Resource Servers, validating tokens, and provides a partial code example."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Provides a code example for a 'Simple Auth MCP Server' demonstrating OAuth authentication to protect server resources, rather than explicit best practices."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Provides a code snippet demonstrating the implementation of authentication middleware and routes for an MCP server, which is a security best practice."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 5,
+            "avg_signal_pct": 51,
+            "high_useful_count": 3,
+            "assessment": "This strategy yielded some useful chunks that directly address security best practices for MCP servers, particularly regarding transport and general implementation guidelines. However, a significant portion of the content was either high-level architectural descriptions, future plans, or code examples that demonstrated rather than explicitly stated best practices, leading to a moderate average signal percentage and several cut-off chunks."
+          },
+          "_relevant_words": 1064,
+          "_noise_words": 1014
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Provides specific security recommendations for using remote MCP servers, such as verifying authenticity and managing permissions."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details security risks like the confused deputy problem and token passthrough, along with their mitigations for MCP implementations."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Describes the MCP architecture and design principles, with only general mentions of security boundaries rather than specific best practices."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Outlines future roadmap items related to security guides and best practices, but does not provide the actual practices."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "A changelog entry mentioning clarification of security considerations and best practices, but not detailing them."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Provides numerous specific security requirements and best practices for MCP servers, including token validation, communication security, and authorization flow protection."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "An example code snippet for configuring an MCP server, with no security best practices mentioned."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "medium",
+              "note": "Provides an example of configuring OAuth authentication and token validation for an MCP server, hinting at best practices without explicitly listing them."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 65,
+              "useful": "medium",
+              "note": "Demonstrates an MCP resource server implementing token introspection and RFC 8707 resource validation as security practices."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details DNS rebinding protection mechanisms for MCP server transports, including host and origin validation."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 52,
+            "high_useful_count": 4,
+            "assessment": "This strategy provided several highly relevant chunks detailing specific security best practices for MCP servers, particularly regarding authorization, token handling, and transport security. However, it also included many low-signal chunks that were either architectural overviews, roadmaps, changelogs, or code examples without explicit best practice explanations."
+          },
+          "_relevant_words": 2963,
+          "_noise_words": 1973
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_MEDIUM",
+          "2nd": "NAIVE_LARGE",
+          "3rd": "NAIVE_SMALL"
+        },
+        "reasoning": "NAIVE_MEDIUM is superior due to its perfect record of zero mid-answer cuts, ensuring no critical information is lost, and providing the highest number of highly useful chunks with a strong average signal percentage. NAIVE_LARGE, while also having no cuts, includes significantly more noise, making it less efficient for an LLM to process. NAIVE_SMALL is the least effective due to numerous mid-answer cuts that fragment important content and a lower overall signal.",
+        "key_insight": "The absence of critical content loss from mid-answer cuts, combined with a high density of relevant information and manageable noise, was the deciding factor for NAIVE_MEDIUM."
+      }
+    },
+    {
+      "question_id": 7,
+      "question": "How do I test and debug my MCP server?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details the MCP Inspector, an interactive tool for testing and debugging MCP servers, covering its features and usage."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Provides a code example for running an MCP server with configuration options, but no direct testing or debugging information."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Presents a code example for defining prompts in an MCP server, without addressing testing or debugging."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Describes how to run various example MCP servers from a package, but does not provide testing or debugging instructions."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Demonstrates how to implement logging and send notifications within an MCP server, which are useful for debugging."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Provides a code example for a basic FastMCP server with various components, but no testing or debugging information."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Offers specific troubleshooting steps and log file locations for debugging MCP server integration with Claude for Desktop."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Details advanced FastMCP server configuration, mounting in Starlette, and transport options, but not testing or debugging."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Presents a minimal code example for a FastMCP server with a single tool, without addressing testing or debugging."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Shows a code example for an MCP server configured with OAuth authentication, but does not cover testing or debugging."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 1,
+            "avg_signal_pct": 24,
+            "high_useful_count": 2,
+            "assessment": "This strategy yielded two highly useful chunks directly addressing testing and debugging tools and processes. The remaining chunks were mostly code examples or server configuration details, offering little direct guidance on testing or debugging."
+          },
+          "_relevant_words": 730,
+          "_noise_words": 986
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Introduces the MCP Inspector as a key debugging tool and details its setup and features, but is cut off mid-feature description."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Provides code for running an MCP server with various configurations but does not explain how to test or debug it."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Provides code for defining prompts in an MCP server but does not explain how to test or debug it."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Details FastMCP server settings, including a 'debug' flag, but doesn't explain testing or debugging procedures."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Offers troubleshooting steps for common server issues, including checking logs and manually running the server."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Explains how to run example MCP servers but does not cover testing or debugging custom servers."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Describes CLI commands for running MCP servers and mentions error logging during server startup, but not testing or debugging functionality."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "medium",
+              "note": "Provides a code example of using context for logging and notifications within an MCP tool, which is a debugging technique."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Continues detailing MCP Inspector features and provides best practices for a development and testing workflow."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Provides various FastMCP code examples, including using the Context object for logging and progress, which can aid debugging but is not a direct guide."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 1,
+            "avg_signal_pct": 34,
+            "high_useful_count": 3,
+            "assessment": "This strategy yielded a few highly relevant chunks detailing the MCP Inspector and general troubleshooting. However, many chunks were code examples for server features or running servers, which are not directly about testing and debugging methods."
+          },
+          "_relevant_words": 630,
+          "_noise_words": 870
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Provides detailed information on the MCP Inspector, a key tool for testing and debugging MCP servers, including installation, features, and best practices."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Provides an example of how to run a specific MCP server, which is a prerequisite for testing, but does not explain testing or debugging methods."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Shows an example of defining an MCP server with prompts, which is not directly related to testing or debugging."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Explains how to run various example MCP servers, which is a prerequisite for testing, but does not cover testing or debugging methodologies."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Provides an example of an MCP server implementing notification features, which is not directly about testing or debugging the server."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Shows an example of defining a FastMCP echo server, which is not directly related to testing or debugging."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Shows a minimal example of defining a FastMCP echo server, which is not directly related to testing or debugging."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Provides an example of how to run an OAuth-enabled MCP server, which is a prerequisite for testing, but does not explain testing or debugging methods."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Describes the internal main entry point of the MCP server, including logging, which is not directly a guide for user testing or debugging."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Contains a direct mention of using the MCP Inspector for testing and debugging in 'Development Mode', but is largely filled with server configuration, deployment, and example code."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 1,
+            "avg_signal_pct": 22,
+            "high_useful_count": 1,
+            "assessment": "This strategy provided one highly relevant chunk detailing the MCP Inspector, which is the primary tool for testing and debugging MCP servers. Another chunk offered a useful command for development mode testing. However, the majority of the chunks were code examples or server running instructions, contributing very low signal for the actual testing and debugging process."
+          },
+          "_relevant_words": 775,
+          "_noise_words": 1038
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_LARGE",
+          "2nd": "NAIVE_MEDIUM",
+          "3rd": "NAIVE_SMALL"
+        },
+        "reasoning": "NAIVE_LARGE is ranked first because it delivers the most critical information, the MCP Inspector, in a single, complete, high-signal chunk (Chunk 1). While it has high overall noise and a cut in a medium-signal chunk, the integrity of the primary debugging tool's explanation is preserved. NAIVE_MEDIUM ranks second as it also provides a complete, high-signal chunk on the MCP Inspector, but suffers from a critical cut in another highly relevant chunk detailing specific troubleshooting steps. NAIVE_SMALL is last due to its primary flaw being the fragmentation and cutting of the MCP Inspector's description across two chunks, making the explanation of the most important debugging tool incomplete and confusing for an LLM.",
+        "key_insight": "The completeness and integrity of the description of the primary debugging tool (MCP Inspector) was the deciding factor, as fragmented or cut information about this core component is more detrimental than overall noise or less critical cuts."
+      }
+    },
+    {
+      "question_id": 8,
+      "question": "What is the difference between MCP tools and resources?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk thoroughly describes the management and functionality of MCP resources, providing a clear definition of one half of the question."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "medium",
+              "note": "Provides practical examples of how resources are defined and used, contributing to understanding resources but not tools or their differences."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk provides a detailed specification of MCP resources, their purpose, capabilities, and how they are accessed, but cuts off mid-example and does not mention tools."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Demonstrates how a tool is defined using a decorator, offering a practical example of a tool but lacking definitions or comparisons to resources."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "medium",
+              "note": "This chunk shows that clients list and manage resources and tools separately, implying they are distinct entities, but does not define their differences."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk defines `ResourceLink` and `EmbeddedResource` as content types and provides detailed `ToolAnnotations` for tools, highlighting their distinct characteristics and purposes."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "Provides more examples of resource definition, but the primary focus is on completion logic, not the distinction between tools and resources."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "medium",
+              "note": "Shows client-side code listing both resources and tools separately, reinforcing their distinct nature, but without defining them."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk provides direct, contrasting examples of how a resource (data access) and a tool (action/function) are defined, clearly illustrating their practical difference."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "This chunk provides a comprehensive definition of MCP tools, how they are registered, their properties, and explicitly mentions their ability to access resources, which is key for differentiation."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 1,
+            "avg_signal_pct": 79,
+            "high_useful_count": 6,
+            "assessment": "This strategy performed well, with most chunks providing relevant information about either resources or tools, and several chunks directly highlighting their differences or distinct characteristics. The average signal percentage is high, and a good number of chunks were highly useful for answering the question."
+          },
+          "_relevant_words": 1978,
+          "_noise_words": 416
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Clearly defines MCP tools and resources, their distinct properties (input/output schema vs. URI/mimeType), and how they are interacted with (call vs. read)."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Illustrates the operational difference between reading a resource and calling a tool with concrete code examples."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 75,
+              "useful": "medium",
+              "note": "Shows that tools and resources are distinct, managed components within a session group, reinforcing their separate existence and handling."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Details the management of resources but does not discuss tools or their distinction from resources."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Indicates that tools and resources are distinct configurable entities within the FastMCP server, but doesn't explain their functional differences."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Provides examples of how resources are declared and what kind of data they can represent, but does not mention tools."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Defines MCP resources as data providers for language models, identified by URIs, and details their capabilities, but offers no information on tools."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Demonstrates how a tool is declared and its ability to process data and interact with the context, but doesn't explicitly define the difference from resources."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "medium",
+              "note": "Highlights that tools and resources are distinct components fetched, aggregated, and managed separately within a session group."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Defines 'Resource' as a content block type and notes a specific interaction where resource links returned by tools might not be listed as general resources."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 50,
+            "high_useful_count": 2,
+            "assessment": "This strategy provided several chunks that clearly define and differentiate MCP tools and resources, particularly chunks 1 and 2. Other chunks reinforced their distinct nature and management, contributing to a comprehensive understanding of their differences."
+          },
+          "_relevant_words": 836,
+          "_noise_words": 724
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "Describes the technical implementation of a resource manager in FastMCP, but does not mention tools or their difference from resources."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Provides code examples of how to define resources in FastMCP, but does not mention tools or their difference."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Provides a comprehensive definition and specification of MCP resources, including their purpose and capabilities, but does not mention tools."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Provides a code example of how to define a tool in FastMCP, but lacks definitions or comparative information with resources."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Provides a code example of a resource and mentions resource templates, but does not define tools or their differences."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 80,
+              "useful": "high",
+              "note": "Contains a table that directly defines and differentiates MCP tools and resources based on purpose, control, and examples."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "medium",
+              "note": "Provides code examples for both a resource and a tool, illustrating their usage in FastMCP."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "Describes the technical implementation of resource templates in FastMCP, but does not mention tools or their difference from resources."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "Describes the technical implementation of a tool manager in FastMCP, but does not mention resources or their difference from tools."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Contains a table and detailed sections that define and differentiate MCP tools and resources based on purpose, control, and examples."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 39,
+            "high_useful_count": 2,
+            "assessment": "This strategy yielded two highly useful chunks (6 and 10) that directly answer the question with comparative tables and detailed explanations. The remaining chunks provided either technical details or examples for only one of the concepts, resulting in a low average signal percentage."
+          },
+          "_relevant_words": 2025,
+          "_noise_words": 1571
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_MEDIUM",
+          "2nd": "NAIVE_LARGE",
+          "3rd": "NAIVE_SMALL"
+        },
+        "reasoning": "NAIVE_MEDIUM provides the best balance of high relevant word density (82.6%) and low noise, ensuring the LLM receives focused and efficient information across multiple highly useful chunks. While NAIVE_LARGE contains highly direct comparative tables, its significantly higher noise words (1571) and lower relevant word density (56.3%) would make it less efficient for the LLM to process. NAIVE_SMALL is too sparse and noisy, with the lowest relevant word density and total relevant words.",
+        "key_insight": "The superior relevant word density and lower noise in NAIVE_MEDIUM, despite one cut mid-answer, ultimately outweighed the specific, direct comparative tables found in NAIVE_LARGE, as the latter's overall noise level would hinder efficient answer extraction."
+      }
+    },
+    {
+      "question_id": 9,
+      "question": "What transport options does MCP support and when should I use each?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Focuses on security, debugging, and backwards compatibility for transports, not their types or primary use cases."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Clearly defines stdio and Streamable HTTP transports and their specific use cases."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "medium",
+              "note": "Mentions custom transports as an option and discusses client compatibility with old vs new HTTP transports."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Provides implementation details and example usage for a deprecated SSE server transport, not its general use cases."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 75,
+              "useful": "high",
+              "note": "Explains the deprecated SSE transport and its past use cases, and details custom transports and their use cases."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 55,
+              "useful": "medium",
+              "note": "Describes the two main MCP transport mechanisms (Stdio and Streamable HTTP) and their general characteristics."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Provides implementation details and class definitions for the Streamable HTTP server transport."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Provides implementation details and class definitions for the Streamable HTTP client transport."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Continues with implementation details for the Streamable HTTP server transport, focusing on initialization and error responses."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Defines stdio and Streamable HTTP as standard transports, describes their mechanics, and mentions custom transports."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 38,
+            "high_useful_count": 3,
+            "assessment": "The strategy yielded several highly useful chunks that directly answer the question about MCP transport options and their use cases. However, a significant portion of the chunks were low signal, focusing on implementation details rather than the core question."
+          },
+          "_relevant_words": 1522,
+          "_noise_words": 2433
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Identifies two transport types (Stdio, Streamable HTTP) and a use case for Stdio, but much of the chunk is about other protocol details."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Primarily discusses transport implementation, security, and compatibility, with minimal direct answer content."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 60,
+              "useful": "high",
+              "note": "Clearly defines Stdio transport and provides multiple specific use cases, though it cuts off a code example."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "medium",
+              "note": "Focuses on client/server compatibility for old and new HTTP transports and mentions custom transports, but lacks explicit use cases."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Provides a code example for detecting Streamable HTTP versus legacy SSE transport, with little direct answer content."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Details the implementation of an SSE server transport, but does not explain when to use it as a transport option."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Contains code examples and implementation specifics for SSE transport, without addressing its general use cases."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Identifies Stdio and Streamable HTTP transports and a use case for Stdio, but is cut off and contains significant architectural overview."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Describes the Streamable HTTP transport mechanism and its capabilities, which implies its use cases, but the chunk is cut off."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Contains code and internal implementation details for Streamable HTTP, with minimal information on its general use cases."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 3,
+            "avg_signal_pct": 28,
+            "high_useful_count": 1,
+            "assessment": "This strategy yielded a few chunks that identify transport options and some use cases, particularly for Stdio. However, many chunks are low signal, focusing on implementation details or compatibility rather than direct answers to 'when to use each' for all transports."
+          },
+          "_relevant_words": 581,
+          "_noise_words": 1527
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "high",
+              "note": "This chunk clearly defines stdio and Streamable HTTP transports and their use cases, but cuts off mid-discussion about SSE."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "This chunk discusses client support for older transports and custom transports, which is relevant to the options."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk is mostly code and implementation details for the deprecated SSE server transport, not directly answering the question."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "This chunk details the deprecated SSE transport and introduces custom transports, but much of it is general best practices or code examples."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk is mostly code and implementation details for the Streamable HTTP server transport, not directly answering the question."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk is mostly code and implementation details for the Streamable HTTP client transport, not directly answering the question."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "This chunk clearly defines stdio and Streamable HTTP, how they work, and their security aspects, but ends mid-sentence."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "This chunk is a code snippet demonstrating how to run a server with streamable-http, not describing the options or their use cases."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "This chunk provides an overview of transport options (stdio, Streamable HTTP) and a dedicated section on transport selection and use cases."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk is mostly code and implementation details for the stdio server transport, not directly answering the question."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 2,
+            "avg_signal_pct": 40,
+            "high_useful_count": 3,
+            "assessment": "This strategy provided some highly relevant chunks that directly answer the question about MCP transport options and their use cases. However, it also included many chunks that were primarily code examples or implementation details, significantly lowering the average signal percentage and overall usefulness."
+          },
+          "_relevant_words": 2776,
+          "_noise_words": 3465
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_MEDIUM",
+          "2nd": "NAIVE_LARGE",
+          "3rd": "NAIVE_SMALL"
+        },
+        "reasoning": "NAIVE_MEDIUM is ranked first because it delivered several highly useful chunks directly answering the question without any critical mid-answer cuts, ensuring completeness of key information. While it had a notable amount of noise, the integrity of its high-signal content was preserved. NAIVE_LARGE had the best relevant-to-noise ratio and highest total relevant words, but its critical mid-answer cuts on two very high-signal chunks (80% and 90%) are a severe drawback, potentially leading to incomplete answers. NAIVE_SMALL performed poorly across the board, with low signal, high noise, and multiple critical cuts.",
+        "key_insight": "The absence of critical mid-answer cuts on high-signal chunks was the deciding factor, prioritizing the completeness of core answers over a slightly better relevant-word-to-noise-word ratio, as an LLM can filter noise but cannot invent missing information."
+      }
+    },
+    {
+      "question_id": 10,
+      "question": "Show me a minimal working FastMCP server with one tool that takes a string input and returns a string.",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Provides a complete, minimal FastMCP server with a single string-in/string-out tool."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Contains the required tool definition but also includes irrelevant resource and prompt definitions."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "medium",
+              "note": "Provides a working server with a string-in/string-out tool, but includes significant extra configuration details and comments."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Defines a tool with the correct signature but the implementation is complex and not minimal, involving LLM interaction."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Contains only resource definitions, not a tool definition."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Defines a tool that takes string inputs (and an int) and returns a string, but uses pydantic.Field which adds complexity beyond a minimal example."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "The tool defined takes integer inputs, not string inputs as requested."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "The tool defined takes integer inputs, not string inputs, and includes irrelevant resources and prompts."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Contains a tool that takes string inputs and returns a string, but also includes an irrelevant integer-based tool."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "The tool takes a string input but returns an Image object, not a string."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 34,
+            "high_useful_count": 1,
+            "assessment": "Chunk 1 perfectly answers the question with a minimal example. Other chunks either contain the answer with significant irrelevant content or fail to meet key requirements like input/output types or minimality."
+          },
+          "_relevant_words": 189,
+          "_noise_words": 427
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Provides a complete, minimal FastMCP server with one tool taking and returning a string."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "Contains the requested tool definition but also includes irrelevant resource and prompt examples."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "high",
+              "note": "Provides a complete working FastMCP server with a tool that takes a string (with default) and returns a string, including server execution."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Shows a tool taking and returning a string, but it's an async tool using Context and LLM sampling, making it less 'minimal'."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Defines resources, not a tool, making it irrelevant to the question."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Shows a tool with string input and string output, but uses pydantic.Field and has multiple parameters, including an integer, making it less minimal."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Contains various FastMCP examples, but the only tool that takes a string and returns a string is complex (async, Context), and the chunk is mostly irrelevant."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "The provided tool takes integers, and the string in/out example is a resource, not a tool."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "The provided tool takes integers, and the string in/out example is a resource, not a tool; also includes a prompt."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Contains a tool (get_weather) that takes a string input and returns a string, but also includes an irrelevant sum tool."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 36,
+            "high_useful_count": 2,
+            "assessment": "The strategy provided two highly relevant chunks (1 and 3) that directly answer the question with minimal examples. However, many chunks were either irrelevant or contained significant noise, leading to a low average signal percentage."
+          },
+          "_relevant_words": 229,
+          "_noise_words": 554
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Provides a complete, minimal FastMCP server with one tool taking string input and returning string output."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "medium",
+              "note": "Contains the requested tool definition and server setup but includes additional, irrelevant resource and prompt definitions."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 65,
+              "useful": "medium",
+              "note": "Provides a FastMCP server with a suitable tool and server run command, but includes extra configuration details."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "low",
+              "note": "Shows a FastMCP server with a tool that takes a string and returns a string, but the tool's implementation is complex and involves LLM interaction, not minimal."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 0,
+              "useful": "low",
+              "note": "Defines FastMCP resources, not a tool, making it irrelevant to the question."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Provides a FastMCP server with a tool that returns a string, but uses pydantic.Field for parameter descriptions, making it less minimal."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Shows a FastMCP server with a tool that takes integers, and a resource that takes a string, but no tool that takes a string and returns a string."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Defines a FastMCP server with an integer-based tool, and string-based resources and prompts, but no string-based tool."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Provides a FastMCP server with a tool (get_weather) that takes string input and returns string output, alongside another irrelevant tool."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "Shows a FastMCP server with a tool that takes a string input but returns a custom Image object, not a simple string."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 41,
+            "high_useful_count": 1,
+            "assessment": "The NAIVE_LARGE strategy successfully identified one highly relevant chunk that directly answers the question with a minimal example. However, many other chunks were diluted with irrelevant content or provided examples that did not precisely match the 'string input, string output tool' requirement, leading to a low average signal percentage."
+          },
+          "_relevant_words": 239,
+          "_noise_words": 376
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_LARGE",
+          "2nd": "NAIVE_SMALL",
+          "3rd": "NAIVE_MEDIUM"
+        },
+        "reasoning": "NAIVE_LARGE is ranked first due to its superior relevant word density (38.8%) and the lowest total noise words (376), ensuring the LLM receives the most signal with the least distraction. While NAIVE_SMALL offers two 'high useful' chunks, its overall relevant word density is lower, and it introduces significantly more noise. NAIVE_MEDIUM falls behind in both density and total noise compared to NAIVE_LARGE.",
+        "key_insight": "The deciding factor was NAIVE_LARGE's optimal balance of high relevant word density and minimal total noise, providing the most efficient and focused context for the LLM to extract the minimal working example."
+      }
+    },
+    {
+      "question_id": 11,
+      "question": "How does the MCP client-server architecture work and how do the host, client, and server components communicate?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Provides a comprehensive overview of the architecture, component roles, and communication basics including JSON-RPC and message types."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Details the protocol and transport layers, message types, and connection lifecycle, which are crucial for understanding communication."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Explains the client's role in communication, especially regarding sampling and user interaction, and clarifies host-client distinction."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Clearly defines the host, client, and server roles and their one-to-one connection model within the architecture."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Elaborates on the data and transport layers, explaining how communication channels and authentication work between components."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Describes server capabilities (resources, tools, prompts) but less on the direct communication mechanisms between host, client, and server."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Primarily a code example for running a server, with minimal direct information on architecture or inter-component communication."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Provides in-depth details on the connection lifecycle, especially the initialization phase and capability negotiation between client and server."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Details client-server communication via client primitives and notifications, and provides a concrete JSON-RPC example of the initialization handshake."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Describes server building blocks (tools, resources, prompts) and tool execution, which implies server-client interaction but doesn't detail the broader communication architecture."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 1,
+            "avg_signal_pct": 81,
+            "high_useful_count": 7,
+            "assessment": "The NAIVE_MEDIUM strategy provided a strong set of chunks, effectively covering the MCP architecture, component roles, and communication mechanisms. Most chunks were highly relevant and useful, detailing the layers, message types, and connection lifecycle."
+          },
+          "_relevant_words": 3335,
+          "_noise_words": 490
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": true,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Clearly defines the client-host-server architecture and the roles of each component, mentioning JSON-RPC for communication."
+            },
+            "2": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Explains the client-server architecture, defines components, and introduces protocol and transport layers for communication."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Details server responsibilities, design principles influencing the architecture, and introduces core JSON-RPC message types for communication."
+            },
+            "4": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Provides a clear overview of MCP participants (host, client, server) and their relationships within the architecture."
+            },
+            "5": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Illustrates the 1:1 client-server connection, distinguishes local/remote servers, and defines the data and transport layers for communication."
+            },
+            "6": {
+              "cut_mid_answer": true,
+              "signal_pct": 70,
+              "useful": "medium",
+              "note": "Clarifies the role of MCP clients, their relationship with the host, and introduces client features like sampling, which is a communication pattern."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Clearly defines the roles of MCP Host, Client, and Server, emphasizing the 1:1 client-server connection with an example and diagram."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details transport mechanisms, JSON-RPC message types, and the three phases of the connection lifecycle (initialization, message exchange, termination)."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Provides a detailed explanation of the connection lifecycle, particularly the initialization phase, including capability negotiation and protocol version agreement."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk is a code example for setting up an MCP server and demonstrates a transport, but doesn't explain the architecture or communication flow conceptually."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 9,
+            "avg_signal_pct": 84,
+            "high_useful_count": 8,
+            "assessment": "The NAIVE_SMALL strategy provided many highly relevant chunks that comprehensively describe the MCP client-host-server architecture, the roles of each component, and the communication mechanisms including layers, message types, and connection lifecycle. Most chunks had high signal percentage, though some minor cut-offs were present."
+          },
+          "_relevant_words": 1728,
+          "_noise_words": 244
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Clearly defines the client-host-server architecture, roles of each component, and communication via JSON-RPC message types and capability negotiation."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Explains the protocol and transport layers, message types, and connection lifecycle, reinforcing the architecture and communication methods."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Describes the client's role and specific communication features like sampling and roots, which are examples of data exchanged."
+            },
+            "4": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Clearly defines the participants (host, client, server), their relationships, and the data and transport layers for communication, though it ends abruptly."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This is a code snippet demonstrating server implementation and transport usage, offering minimal conceptual information about the architecture or communication."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Provides a detailed explanation of the client-server connection lifecycle, including initialization, capability negotiation, operation, and shutdown phases."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Describes server capabilities (tools, resources, prompts) and how they are exposed and used, detailing the content of server-client communication."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "This chunk is mostly Python code and internal SDK documentation for ServerSession, providing implementation details rather than a conceptual explanation of the architecture or communication."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Details how servers expose resources and how clients interact with them through specific protocol messages, illustrating a type of communication."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Details the two primary transport mechanisms (stdio and Streamable HTTP) and how messages are exchanged over them, directly addressing communication methods."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 5,
+            "avg_signal_pct": 66,
+            "high_useful_count": 5,
+            "assessment": "This strategy provided several highly useful chunks that directly address the MCP architecture and communication methods. However, a notable portion of chunks were cut off mid-content, and some contained lower-signal implementation details or specific feature descriptions."
+          },
+          "_relevant_words": 5075,
+          "_noise_words": 2154
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_MEDIUM",
+          "2nd": "NAIVE_SMALL",
+          "3rd": "NAIVE_LARGE"
+        },
+        "reasoning": "NAIVE_MEDIUM provides the best balance, offering comprehensive chunks with high relevant word density and minimal fragmentation (only one cut mid-answer). While NAIVE_SMALL had a slightly better relevant-to-noise ratio, its excessive fragmentation across 9 out of 10 chunks would severely hinder an LLM's ability to synthesize a coherent answer. NAIVE_LARGE performed poorly due to high noise, lower signal, and significant fragmentation.",
+        "key_insight": "The minimal fragmentation (low 'cut_mid_answer' count) in NAIVE_MEDIUM, combined with its strong relevant-to-noise ratio, was the deciding factor, as it ensures a more complete and less disjointed understanding of the complex architecture and communication flow."
+      }
+    },
+    {
+      "question_id": 12,
+      "question": "How do I implement both a tool and a resource in the same FastMCP server?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes the internal ResourceManager, not how to implement tools and resources on a FastMCP server from a user perspective."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk provides a direct code example showing both a tool and multiple resources implemented on the same FastMCP server instance."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes the internal ToolManager, not how to implement tools and resources on a FastMCP server from a user perspective."
+            },
+            "4": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "This chunk explains how to add tools using the decorator but does not show how to add resources in the same context."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "This chunk only shows an example of a tool and does not include any resources."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "This chunk only shows an example of a tool and does not include any resources."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "This chunk details the FastMCP server's initialization of tool and resource managers, but not the user-facing implementation of both."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk provides a direct code example showing both a tool and a resource implemented on the same FastMCP server instance."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "This chunk only shows examples of resources and does not include any tools."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes resource template functionality, which is too low-level and does not mention tools."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 2,
+            "avg_signal_pct": 35,
+            "high_useful_count": 2,
+            "assessment": "This strategy yielded two highly relevant chunks that directly answer the question with code examples. Several other chunks were too low-level or only addressed one part of the question, leading to a low average signal percentage."
+          },
+          "_relevant_words": 447,
+          "_noise_words": 1477
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes the internal ResourceManager, not the high-level implementation of tools and resources in a FastMCP server."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "This chunk shows the FastMCP server's methods for listing and calling tools/resources, indicating their presence but not their direct implementation syntax."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk is a client-side example demonstrating how to use tools and resources, not how to implement them in the server."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk defines server settings related to tools and resources, but does not show their implementation."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk provides a clear, concise example demonstrating how to implement both a tool and multiple resources using decorators on a FastMCP instance."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes the internal ToolManager, not the high-level implementation of tools and resources in a FastMCP server."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "This chunk shows tool implementation but only hints at resources without showing their direct implementation."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "This chunk shows tool implementation and server configuration, but does not show resource implementation."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk details FastMCP initialization parameters, confirming support for tools and resources, but not their direct implementation syntax."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk provides another clear example demonstrating how to implement both a tool and a resource using decorators on a FastMCP instance."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 40,
+            "high_useful_count": 2,
+            "assessment": "This strategy successfully identified two highly relevant chunks (5 and 10) that directly answer the question with clear code examples. The remaining chunks provided less direct or irrelevant information, focusing on internal mechanisms or client usage."
+          },
+          "_relevant_words": 366,
+          "_noise_words": 962
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes the internal ResourceManager, not how to implement tools and resources together in a FastMCP server."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk provides a direct example of implementing both a tool and multiple resources (including a template) on the same FastMCP instance using decorators."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes the internal ToolManager, not how to implement tools and resources together in a FastMCP server."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "medium",
+              "note": "This chunk shows how to implement a tool, but does not include an example of a resource in the same server."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "This chunk focuses on server configuration and only shows a tool, not a resource, in the same server."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "This chunk provides a clear example of implementing both a tool and a resource on the same FastMCP instance using decorators."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "This chunk shows how to implement resources, but does not include an example of a tool in the same server."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "This chunk describes resource template functionality, which is an internal detail, not the user-facing implementation of tools and resources together."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "This chunk defines the base Resource class, which is an internal detail and not directly relevant to implementing both tools and resources in a server."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "high",
+              "note": "This chunk defines the FastMCP server class, showing it initializes both a ToolManager and ResourceManager, confirming it supports both, but the decorators themselves are not fully shown."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 1,
+            "avg_signal_pct": 50,
+            "high_useful_count": 3,
+            "assessment": "This strategy provided excellent direct examples of implementing both tools and resources in the same FastMCP server. It also included the core FastMCP server definition, which confirms the underlying architecture supports both, despite one chunk being cut mid-answer."
+          },
+          "_relevant_words": 932,
+          "_noise_words": 1173
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_SMALL",
+          "2nd": "NAIVE_MEDIUM",
+          "3rd": "NAIVE_LARGE"
+        },
+        "reasoning": "NAIVE_SMALL is superior as it delivers two perfectly relevant, high-signal code examples (Chunks 5 & 10) without any critical mid-answer cuts, ensuring complete implementation details. NAIVE_LARGE, despite its high relevant word count and ratio, suffers from a critical 'cut_mid_answer' on a high-signal chunk (Chunk 10) that explicitly states key implementation details are missing. NAIVE_MEDIUM is a decent alternative, also providing two high-signal chunks, but with a higher overall noise burden compared to NAIVE_SMALL.",
+        "key_insight": "The integrity of high-signal chunks, specifically avoiding 'cut_mid_answer' on critical information, outweighs a higher total relevant word count if that content is incomplete or fragmented."
+      }
+    },
+    {
+      "question_id": 13,
+      "question": "How do I handle errors and exceptions in MCP tool implementations?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Defines the base McpError exception type used across MCP."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Shows ToolError being raised when a tool is not found, which is related to tool operations but not directly error handling within a tool's implementation."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Defines FastMCPError and specific subclasses like ToolError for tool operations."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Discusses general MCP error handling concepts, standard error codes, propagation, and best practices for error management and security."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "high",
+              "note": "Demonstrates catching generic exceptions during tool execution and re-raising them as ToolError, providing a direct example of error handling in tool implementations."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 35,
+              "useful": "medium",
+              "note": "Illustrates server-level error handling for requests, catching McpError and general exceptions, which would include errors originating from tools."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 2,
+              "useful": "low",
+              "note": "Primarily deals with HTTP transport-level error responses and validation, not error handling within MCP tool implementations."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Demonstrates logging error messages using ctx.error within a tool, but does not show exception handling."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "medium",
+              "note": "Shows error handling in a resource reading operation (catching Exception and raising ResourceError), which is a relevant pattern for tool implementations."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 2,
+              "useful": "low",
+              "note": "Handles CLI-specific errors like import failures and invalid argument formats, not errors within MCP tool implementations."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 35,
+            "high_useful_count": 3,
+            "assessment": "This strategy successfully identified chunks defining core MCP exception types and a direct example of exception handling within a tool's run method. However, many chunks had low signal due to focusing on related but distinct error handling contexts like CLI or HTTP transport."
+          },
+          "_relevant_words": 486,
+          "_noise_words": 1943
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Defines `McpError`, a core exception type for errors over MCP connections, relevant for understanding what errors might be raised."
+            },
+            "2": {
+              "cut_mid_answer": true,
+              "signal_pct": 40,
+              "useful": "low",
+              "note": "Mentions `ToolError` and the `ToolManager`, but the `call_tool` method, which would contain direct error handling logic, is cut off."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 70,
+              "useful": "high",
+              "note": "Provides a concrete client-side example of handling tool execution errors by checking `result.isError` and extracting error messages."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Demonstrates error handling for resource operations using `ResourceError` and logging, which provides a general pattern applicable to other MCP components like tools."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Directly defines `ToolError` and other custom exceptions used within FastMCP, which are crucial for specific error handling within tool implementations."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 50,
+              "useful": "low",
+              "note": "Explains general error handling principles for MCP transport implementations, which are not specific to tool implementations."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Defines the `Tool` class and imports `ToolError`, but provides little direct information on how to handle errors within tool implementations, and is cut off."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 40,
+              "useful": "low",
+              "note": "Describes standard MCP error codes and propagation mechanisms at a high level, but lacks specific implementation details for tools."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Demonstrates server-side error handling, catching `McpError` and general `Exception`, and constructing `ErrorData` for responses, which is relevant for the server executing a tool."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Provides crucial guidance on how tool errors should be reported (via `isError` in `CallToolResult`) for LLM self-correction, directly addressing tool implementation error handling."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 2,
+            "avg_signal_pct": 65,
+            "high_useful_count": 5,
+            "assessment": "This strategy yielded several highly useful chunks that directly address error handling in MCP tool implementations, particularly regarding specific error types and reporting mechanisms. However, some chunks were less focused or cut off relevant implementation details, reducing their overall utility."
+          },
+          "_relevant_words": 908,
+          "_noise_words": 716
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Defines McpError, a base exception for MCP connections, relevant for understanding error types."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "medium",
+              "note": "Shows ToolError being raised when an unknown tool is called, providing an example of error handling."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Defines ToolError and other FastMCP-specific exceptions, crucial for understanding error types."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 60,
+              "useful": "high",
+              "note": "Demonstrates how exceptions during tool execution are caught and re-raised as ToolError, directly addressing error handling."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Focuses on error handling within the streamable HTTP server, not directly on MCP tool implementations."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "medium",
+              "note": "Demonstrates how an MCP tool can log errors using ctx.error, which is a form of error reporting."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Deals with error handling within the MCP CLI for server setup and import, not tool execution."
+            },
+            "8": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "medium",
+              "note": "Illustrates client-side error handling when listing or calling MCP tools, showing how tool errors are presented to the client."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Deals with error handling specific to OAuth authorization requests and responses, unrelated to MCP tool implementations."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 5,
+              "useful": "low",
+              "note": "Defines an example MCP tool but does not show any error handling within its implementation."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 0,
+            "avg_signal_pct": 39,
+            "high_useful_count": 3,
+            "assessment": "This strategy provided some highly relevant chunks that define core exception types and demonstrate how exceptions are caught and re-raised within the Tool.run method. However, a significant portion of the chunks focused on error handling in other parts of the MCP system (CLI, HTTP server, client, authentication) rather than directly within tool implementations, leading to a moderate average signal percentage."
+          },
+          "_relevant_words": 668,
+          "_noise_words": 2925
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_SMALL",
+          "2nd": "NAIVE_MEDIUM",
+          "3rd": "NAIVE_LARGE"
+        },
+        "reasoning": "NAIVE_SMALL is superior due to its significantly higher relevant word density (56% signal) and lower noise, providing focused and actionable guidance on error handling within MCP tool implementations, including crucial reporting mechanisms. While it has two mid-answer cuts, the overall clarity and breadth of high-signal content outweigh this. NAIVE_MEDIUM and NAIVE_LARGE suffer from excessive noise, burying relevant information despite containing some useful chunks.",
+        "key_insight": "The deciding factor was NAIVE_SMALL's vastly superior relevant-words-to-noise-words ratio and its inclusion of highly specific, actionable advice on error reporting mechanisms (like `isError` in `CallToolResult`) directly relevant to tool implementations, making the information much more accessible and useful for an LLM."
+      }
+    },
+    {
+      "question_id": 14,
+      "question": "How does MCP handle authentication and authorization between clients and servers?",
+      "stage1_analyses": {
+        "naive_medium": {
+          "strategy": "NAIVE_MEDIUM",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Details the authorization flow, resource parameter implementation, and canonical URIs for MCP servers."
+            },
+            "2": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Provides an overview of MCP authorization, roles, standards compliance, and authorization server discovery."
+            },
+            "3": {
+              "cut_mid_answer": false,
+              "signal_pct": 30,
+              "useful": "low",
+              "note": "Discusses security considerations and the 'Confused Deputy Problem' in the context of MCP authorization, which is tangential to the core 'how'."
+            },
+            "4": {
+              "cut_mid_answer": true,
+              "signal_pct": 50,
+              "useful": "medium",
+              "note": "Covers security aspects like token theft, communication security, PKCE for authorization code protection, and open redirection, which are part of the authorization process."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Describes the general MCP architecture, components, and design principles, with only high-level mentions of security."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Explains authorization server discovery, metadata, a sequence diagram, and dynamic client registration, all crucial to the authorization process."
+            },
+            "7": {
+              "cut_mid_answer": true,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Provides a code example for configuring an MCP resource server with an authorization server, but doesn't explain the mechanism descriptively."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Shows code for setting up authentication middleware and routes in an MCP server implementation, rather than explaining the process."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 85,
+              "useful": "high",
+              "note": "Addresses access token privilege restriction, audience validation, and token passthrough as crucial security aspects of MCP authorization handling."
+            },
+            "10": {
+              "cut_mid_answer": true,
+              "signal_pct": 80,
+              "useful": "high",
+              "note": "Demonstrates the OAuth 2.0 authentication flow with separate AS and RS, including discovery steps, providing practical insight into the 'how'."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 5,
+            "avg_signal_pct": 56.5,
+            "high_useful_count": 5,
+            "assessment": "The strategy provided several highly relevant chunks detailing the OAuth 2.0 based authorization flow, roles, and security considerations. However, it also included some chunks that were either too high-level (architecture) or too low-level (code examples) for a descriptive answer to 'how'."
+          },
+          "_relevant_words": 2239,
+          "_noise_words": 1542
+        },
+        "naive_small": {
+          "strategy": "NAIVE_SMALL",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Describes the authorization flow steps, client registration, PKCE, and the use of resource parameters for authentication and authorization."
+            },
+            "2": {
+              "cut_mid_answer": true,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Outlines the authorization sequence diagram, emphasizes dynamic client registration, and discusses client ID acquisition methods."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Defines the purpose, scope, standards compliance (OAuth 2.1, RFCs), and roles of clients, servers, and authorization servers in MCP's authorization."
+            },
+            "4": {
+              "cut_mid_answer": false,
+              "signal_pct": 25,
+              "useful": "low",
+              "note": "Primarily describes the general MCP architecture and component roles, with only minor mentions of security and authorization decisions by the host."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 80,
+              "useful": "medium",
+              "note": "Explains the legacy approach where MCP servers acted as Authorization Servers and the transition to the new architecture where they are Resource Servers."
+            },
+            "6": {
+              "cut_mid_answer": true,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Focuses on security considerations, attack vectors like the Confused Deputy Problem, and related terminology, rather than the direct auth/auth flow."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Provides implementation details for an Authorization Server, including client registration, login handlers, and a token introspection endpoint for resource servers."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Further elaborates on the authorization server's role, lists required OAuth standards, and describes authorization server discovery via RFC9728."
+            },
+            "9": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Details the MCP server's role as a Resource Server, its use of RFC 9728 metadata, and its reliance on an Authorization Server for token introspection."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 45,
+              "useful": "medium",
+              "note": "Continues the discussion on security, defining Static Client ID and illustrating attack flows related to OAuth proxy usage and user consent."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 5,
+            "avg_signal_pct": 79,
+            "high_useful_count": 6,
+            "assessment": "The NAIVE_SMALL strategy provided a good number of highly relevant chunks that directly address how MCP handles authentication and authorization, detailing roles, flows, and standards. However, several chunks had minor cut-offs, and some included content less directly related to the core auth/auth mechanism."
+          },
+          "_relevant_words": 1474,
+          "_noise_words": 520
+        },
+        "naive_large": {
+          "strategy": "NAIVE_LARGE",
+          "chunks": {
+            "1": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Describes the OAuth 2.1 authorization flow, resource parameter usage, token handling, and security requirements for MCP clients and servers."
+            },
+            "2": {
+              "cut_mid_answer": true,
+              "signal_pct": 95,
+              "useful": "high",
+              "note": "Defines the purpose, roles, standards compliance, authorization server discovery, and dynamic client registration for MCP's authorization mechanism."
+            },
+            "3": {
+              "cut_mid_answer": true,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Details security risks like the Confused Deputy Problem and Token Passthrough, along with their mitigations within MCP's authorization framework."
+            },
+            "4": {
+              "cut_mid_answer": true,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Discusses security measures like PKCE, redirect URI validation, communication security, and strict token audience validation to prevent various attacks."
+            },
+            "5": {
+              "cut_mid_answer": false,
+              "signal_pct": 10,
+              "useful": "low",
+              "note": "Describes the general client-host-server architecture and design principles of MCP, with minimal detail on authentication or authorization mechanisms."
+            },
+            "6": {
+              "cut_mid_answer": false,
+              "signal_pct": 90,
+              "useful": "high",
+              "note": "Demonstrates OAuth 2.0 authentication with separate Authorization and Resource Servers for MCP, including discovery and legacy compatibility."
+            },
+            "7": {
+              "cut_mid_answer": false,
+              "signal_pct": 100,
+              "useful": "medium",
+              "note": "Provides a Python code snippet for a ClientAuthenticator class, demonstrating how client credentials are validated for /token calls."
+            },
+            "8": {
+              "cut_mid_answer": true,
+              "signal_pct": 20,
+              "useful": "low",
+              "note": "Shows SDK configuration for authentication settings and token verification, but most of the chunk is about server deployment and transport."
+            },
+            "9": {
+              "cut_mid_answer": true,
+              "signal_pct": 100,
+              "useful": "high",
+              "note": "Continues the discussion on Token Passthrough risks and introduces Session Hijacking attacks, detailing their descriptions and specific mitigations for MCP servers."
+            },
+            "10": {
+              "cut_mid_answer": false,
+              "signal_pct": 15,
+              "useful": "low",
+              "note": "Outlines future development plans for MCP, including improvements to authentication and security, but most of the chunk is irrelevant."
+            }
+          },
+          "summary": {
+            "cut_mid_answer_count": 6,
+            "avg_signal_pct": 72,
+            "high_useful_count": 6,
+            "assessment": "This strategy provided a good amount of highly relevant information regarding MCP's OAuth 2.1 based authentication and authorization, including detailed flows, roles, and security considerations. However, a significant number of chunks were cut off, and some contained substantial irrelevant content, reducing overall efficiency."
+          },
+          "_relevant_words": 4738,
+          "_noise_words": 1736
+        }
+      },
+      "stage2_ranking": {
+        "ranking": {
+          "1st": "NAIVE_SMALL",
+          "2nd": "NAIVE_LARGE",
+          "3rd": "NAIVE_MEDIUM"
+        },
+        "reasoning": "NAIVE_SMALL is ranked first due to its superior relevant-words-to-noise-words ratio (74%) and significantly lower total noise words, making it the most efficient and least confusing for an LLM. While it has several high-signal cuts, the smaller chunk size likely mitigates the impact compared to NAIVE_LARGE's severe fragmentation of 100% relevant content. NAIVE_MEDIUM is last due to its high noise and low average signal percentage.",
+        "key_insight": "The deciding factor was NAIVE_SMALL's optimal balance of high signal percentage and minimal noise, which prioritizes clarity and processing efficiency for the LLM, outweighing the slightly higher total relevant words of NAIVE_LARGE which came with critical fragmentation of core explanations."
+      }
+    }
+  ],
+  "ranking_tally": {
+    "naive_medium": {
+      "1st": 5,
+      "2nd": 3,
+      "3rd": 7
+    },
+    "naive_small": {
+      "1st": 6,
+      "2nd": 5,
+      "3rd": 4
+    },
+    "naive_large": {
+      "1st": 4,
+      "2nd": 7,
+      "3rd": 4
+    }
+  }
+}

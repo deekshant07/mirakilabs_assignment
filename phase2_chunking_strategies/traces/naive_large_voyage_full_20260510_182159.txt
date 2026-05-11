@@ -1,0 +1,44 @@
+Index Chunking Strategy
+==================================================
+Strategy: naive_large
+Embedder: voyage
+Mode: FULL (all files)
+Loading deduplication manifest...
+   Total files in manifest: 166
+   Deduplication reduction: 27.83%
+FULL MODE: Processing all deduplicated files
+Files to process: 166
+
+======================================================================
+INDEXING STRATEGY: Naive Large (800w/100)
+EMBEDDER: Voyage-4-lite (API)
+======================================================================
+Using Voyage embedder: voyage-4-lite (2048d, 32000 max tokens)
+Creating Chunking Pipeline...
+Strategy: Naive Large (800w/100)
+Embedder: Voyage-4-lite (API)
+Dimensions: 2048
+Collection: chunking_naive_large_voyage
+Batch Size: 32
+Qdrant Timeout: 120s
+Creating Qdrant collection: chunking_naive_large_voyage...
+Qdrant collection created: chunking_naive_large_voyage
+Connecting pipeline components...
+Pipeline created for strategy: Naive Large (800w/100)
+Ready to index documents!
+
+Starting indexing...
+Files to process: 166
+
+Token Limit Check: All 246 chunks within 32000 token limit
+   Max chunk: 1132 tokens | Avg: 614 tokens
+
+Indexing completed!
+Processing time: 48.85 seconds
+Documents written: 246
+Avg time per file: 0.29 seconds
+
+Collection created: chunking_naive_large_voyage
+   Ready for RAG queries!
+
+Strategy indexed successfully!

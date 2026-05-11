@@ -1,0 +1,44 @@
+Index Chunking Strategy
+==================================================
+Strategy: sentence
+Embedder: voyage
+Mode: FULL (all files)
+Loading deduplication manifest...
+   Total files in manifest: 166
+   Deduplication reduction: 27.83%
+FULL MODE: Processing all deduplicated files
+Files to process: 166
+
+======================================================================
+INDEXING STRATEGY: Sentence-Based (6 sent)
+EMBEDDER: Voyage-4-lite (API)
+======================================================================
+Using Voyage embedder: voyage-4-lite (2048d, 32000 max tokens)
+Creating Chunking Pipeline...
+Strategy: Sentence-Based (6 sent)
+Embedder: Voyage-4-lite (API)
+Dimensions: 2048
+Collection: chunking_sentence_voyage
+Batch Size: 32
+Qdrant Timeout: 120s
+Creating Qdrant collection: chunking_sentence_voyage...
+Qdrant collection created: chunking_sentence_voyage
+Connecting pipeline components...
+Pipeline created for strategy: Sentence-Based (6 sent)
+Ready to index documents!
+
+Starting indexing...
+Files to process: 166
+
+Token Limit Check: All 722 chunks within 32000 token limit
+   Max chunk: 2697 tokens | Avg: 249 tokens
+
+Indexing completed!
+Processing time: 176.43 seconds
+Documents written: 722
+Avg time per file: 1.06 seconds
+
+Collection created: chunking_sentence_voyage
+   Ready for RAG queries!
+
+Strategy indexed successfully!

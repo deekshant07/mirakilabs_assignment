@@ -1,0 +1,44 @@
+Index Chunking Strategy
+==================================================
+Strategy: recursive
+Embedder: voyage
+Mode: FULL (all files)
+Loading deduplication manifest...
+   Total files in manifest: 166
+   Deduplication reduction: 27.83%
+FULL MODE: Processing all deduplicated files
+Files to process: 166
+
+======================================================================
+INDEXING STRATEGY: Recursive (2000c/200)
+EMBEDDER: Voyage-4-lite (API)
+======================================================================
+Using Voyage embedder: voyage-4-lite (2048d, 32000 max tokens)
+Creating Chunking Pipeline...
+Strategy: Recursive (2000c/200)
+Embedder: Voyage-4-lite (API)
+Dimensions: 2048
+Collection: chunking_recursive_voyage
+Batch Size: 32
+Qdrant Timeout: 120s
+Creating Qdrant collection: chunking_recursive_voyage...
+Qdrant collection created: chunking_recursive_voyage
+Connecting pipeline components...
+Pipeline created for strategy: Recursive (2000c/200)
+Ready to index documents!
+
+Starting indexing...
+Files to process: 166
+
+Token Limit Check: All 670 chunks within 32000 token limit
+   Max chunk: 959 tokens | Avg: 219 tokens
+
+Indexing completed!
+Processing time: 50.86 seconds
+Documents written: 670
+Avg time per file: 0.31 seconds
+
+Collection created: chunking_recursive_voyage
+   Ready for RAG queries!
+
+Strategy indexed successfully!

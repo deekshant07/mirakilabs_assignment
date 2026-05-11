@@ -1,0 +1,101 @@
+{
+  "dataset_metadata": {
+    "created_at": "2025-11-15",
+    "version": "1.0",
+    "total_questions": 15,
+    "purpose": "Human evaluation for Phase 2 (Chunking) and Phase 3 (Retrieval)",
+    "selection_criteria": "Diverse across categories"
+  },
+  "questions": [
+    {
+      "question_id": 0,
+      "question": "What is the Model Context Protocol (MCP) and what problem does it solve for AI applications?",
+      "original_id": 0,
+      "category": "understanding_fundamentals"
+    },
+    {
+      "question_id": 1,
+      "question": "What are the three MCP primitives (resources, tools, prompts) and when should I use each?",
+      "original_id": 2,
+      "category": "understanding_fundamentals"
+    },
+    {
+      "question_id": 2,
+      "question": "How do I create my first MCP server using FastMCP?",
+      "original_id": 3,
+      "category": "building_servers"
+    },
+    {
+      "question_id": 3,
+      "question": "How do I define a tool with input schema in my FastMCP server?",
+      "original_id": 4,
+      "category": "building_servers"
+    },
+    {
+      "question_id": 4,
+      "question": "How do I build a custom MCP client that connects to MCP servers?",
+      "original_id": 7,
+      "category": "building_clients"
+    },
+    {
+      "question_id": 5,
+      "question": "What transport options does MCP support (stdio and HTTP) and when should I use each?",
+      "original_id": 9,
+      "category": "transport"
+    },
+    {
+      "question_id": 6,
+      "question": "What are security best practices for MCP servers?",
+      "original_id": 12,
+      "category": "security"
+    },
+    {
+      "question_id": 7,
+      "question": "How do I test and debug my MCP server?",
+      "original_id": 13,
+      "category": "production"
+    },
+    {
+      "question_id": 8,
+      "question": "What is the difference between MCP tools and resources?",
+      "original_id": 14,
+      "category": "understanding_fundamentals"
+    },
+    {
+      "question_id": 9,
+      "question": "What transport options does MCP support and when should I use each?",
+      "original_id": 15,
+      "category": "transport"
+    },
+    {
+      "question_id": 10,
+      "question": "Show me a minimal working FastMCP server with one tool that takes a string input and returns a string.",
+      "original_id": 16,
+      "category": "building_servers"
+    },
+    {
+      "question_id": 11,
+      "question": "How does the MCP client-server architecture work and how do the host, client, and server components communicate?",
+      "original_id": 17,
+      "category": "understanding_fundamentals"
+    },
+    {
+      "question_id": 12,
+      "question": "How do I implement both a tool and a resource in the same FastMCP server?",
+      "original_id": 18,
+      "category": "building_servers"
+    },
+    {
+      "question_id": 13,
+      "question": "How do I handle errors and exceptions in MCP tool implementations?",
+      "original_id": 19,
+      "category": "building_servers"
+    },
+    {
+      "question_id": 14,
+      "question": "How does MCP handle authentication and authorization between clients and servers?",
+      "original_id": 20,
+      "category": "security"
+    }
+  ]
+}

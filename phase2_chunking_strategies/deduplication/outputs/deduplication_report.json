@@ -1,0 +1,527 @@
+{
+  "report_metadata": {
+    "created_at": "2026-05-10T12:35:42.071384",
+    "total_files_scanned": 230,
+    "final_files_selected": 166,
+    "total_files_excluded": 64
+  },
+  "version_deduplication": {
+    "summary": "\nVersion-Based Deduplication Summary\n====================================\n\nFiles processed:     230\nFiles selected:      170\nFiles excluded:      60\nReduction:           26.1%\n\nVersion groups found: 23\n\nTop duplicate groups:\n\n  modelcontextprotocol_io_specification_VERSION_server_utiliti...\n    Versions: 2025-06-18, 2025-03-26, 2024-11-05, draft\n    Selected: modelcontextprotocol_io_specification_2025-06-18_server_utilities_logging.md\n\n  modelcontextprotocol_io_specification_VERSION_basic_index.md...\n    Versions: 2025-06-18, 2025-03-26, 2024-11-05, draft\n    Selected: modelcontextprotocol_io_specification_2025-06-18_basic_index.md\n\n  modelcontextprotocol_io_specification_VERSION_basic_utilitie...\n    Versions: 2025-06-18, 2025-03-26, 2024-11-05, draft\n    Selected: modelcontextprotocol_io_specification_2025-06-18_basic_utilities_ping.md\n\n  modelcontextprotocol_io_specification_VERSION_basic_utilitie...\n    Versions: 2025-06-18, 2025-03-26, 2024-11-05, draft\n    Selected: modelcontextprotocol_io_specification_2025-06-18_basic_utilities_progress.md\n\n  modelcontextprotocol_io_specification_VERSION_basic_utilitie...\n    Versions: 2025-06-18, 2025-03-26, 2024-11-05, draft\n    Selected: modelcontextprotocol_io_specification_2025-06-18_basic_utilities_cancellation.md\n",
+    "statistics": {
+      "original_count": 230,
+      "selected_count": 170,
+      "excluded_count": 60,
+      "version_groups": 23
+    },
+    "duplicate_groups": [
+      {
+        "group_id": 1,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_server_utilities_logging.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_utilities_logging.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_server_utilities_logging.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_server_utilities_logging.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_server_utilities_logging.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_utilities_logging.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 2,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_changelog.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_changelog.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_changelog.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_changelog.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_changelog.md",
+        "method": "version_based",
+        "file_count": 3
+      },
+      {
+        "group_id": 3,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_basic_index.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_basic_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_basic_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic_index.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_index.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 4,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_server.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_server.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_server.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server.md",
+        "method": "version_based",
+        "file_count": 3
+      },
+      {
+        "group_id": 5,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_basic_utilities_ping.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_utilities_ping.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_basic_utilities_ping.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_basic_utilities_ping.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic_utilities_ping.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_utilities_ping.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 6,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_basic_utilities_progress.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_utilities_progress.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_basic_utilities_progress.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_basic_utilities_progress.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic_utilities_progress.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_utilities_progress.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 7,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_basic_utilities_cancellation.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_utilities_cancellation.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_basic_utilities_cancellation.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_basic_utilities_cancellation.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic_utilities_cancellation.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_utilities_cancellation.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 8,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_server_resources.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_resources.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_server_resources.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_server_resources.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_server_resources.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_resources.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 9,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_basic_security_best_practices.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_security_best_practices.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic_security_best_practices.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_security_best_practices.md",
+        "method": "version_based",
+        "file_count": 2
+      },
+      {
+        "group_id": 10,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_server_utilities_pagination.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_utilities_pagination.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_server_utilities_pagination.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_server_utilities_pagination.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_server_utilities_pagination.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_utilities_pagination.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 11,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_server_index.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_server_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_server_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_server_index.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_index.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 12,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_client_sampling.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_client_sampling.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_client_sampling.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_client_sampling.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_client_sampling.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_client_sampling.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 13,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_architecture_index.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_architecture_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_architecture_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_architecture_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_architecture_index.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_architecture_index.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 14,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_schema.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_schema.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_schema.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_schema.md",
+        "method": "version_based",
+        "file_count": 2
+      },
+      {
+        "group_id": 15,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_server_tools.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_tools.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_server_tools.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_server_tools.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_server_tools.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_tools.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 16,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_server_utilities_completion.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_utilities_completion.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_server_utilities_completion.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_server_utilities_completion.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_server_utilities_completion.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_utilities_completion.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 17,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_client_roots.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_client_roots.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_client_roots.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_client_roots.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_client_roots.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_client_roots.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 18,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_index.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_index.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_index.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 19,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_basic_lifecycle.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_lifecycle.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_basic_lifecycle.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_basic_lifecycle.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic_lifecycle.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_lifecycle.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 20,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_server_prompts.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_prompts.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_server_prompts.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_server_prompts.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_server_prompts.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_prompts.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 21,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_basic_transports.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_transports.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_basic_transports.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_basic_transports.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic_transports.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "2024-11-05",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_transports.md",
+        "method": "version_based",
+        "file_count": 4
+      },
+      {
+        "group_id": 22,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_client_elicitation.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_client_elicitation.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_client_elicitation.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_client_elicitation.md",
+        "method": "version_based",
+        "file_count": 2
+      },
+      {
+        "group_id": 23,
+        "base_name": "modelcontextprotocol_io_specification_VERSION_basic_authorization.md",
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_authorization.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-03-26_basic_authorization.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic_authorization.md"
+        ],
+        "versions": [
+          "2025-06-18",
+          "2025-03-26",
+          "draft"
+        ],
+        "selected": "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_authorization.md",
+        "method": "version_based",
+        "file_count": 3
+      }
+    ]
+  },
+  "minhash_deduplication": {
+    "summary": "\nMinHash Near-Duplicate Detection Summary\n=========================================\n\nFiles processed:     170\nFiles selected:      166\nFiles excluded:      4\nReduction:           2.4%\n\nDuplicate groups:    4\n\nTop similarity pairs:\n\n  Group 1:\n    modelcontextprotocol_io_specification_2025-06-18_basic_index.md <-> modelcontextprotocol_io_specification_draft_basic.md: 0.898\n  Group 2:\n    modelcontextprotocol_io_specification_2025-06-18_server.md <-> modelcontextprotocol_io_specification_2025-06-18_server_index.md: 1.000\n  Group 3:\n    modelcontextprotocol_io_specification_2024-11-05_architecture.md <-> modelcontextprotocol_io_specification_2025-06-18_architecture_index.md: 0.867\n  Group 4:\n    modelcontextprotocol_io_.md <-> modelcontextprotocol_io_overview_index.md: 1.000",
+    "statistics": {
+      "original_count": 170,
+      "selected_count": 166,
+      "excluded_count": 4,
+      "duplicate_groups": 4
+    },
+    "duplicate_groups": [
+      {
+        "group_id": 1,
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_draft_basic.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_basic_index.md"
+        ],
+        "similarities": {
+          "modelcontextprotocol_io_specification_2025-06-18_basic_index.md <-> modelcontextprotocol_io_specification_draft_basic.md": 0.8984375
+        },
+        "method": "minhash",
+        "threshold": 0.85
+      },
+      {
+        "group_id": 2,
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_server_index.md"
+        ],
+        "similarities": {
+          "modelcontextprotocol_io_specification_2025-06-18_server.md <-> modelcontextprotocol_io_specification_2025-06-18_server_index.md": 1.0
+        },
+        "method": "minhash",
+        "threshold": 0.85
+      },
+      {
+        "group_id": 3,
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2025-06-18_architecture_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_specification_2024-11-05_architecture.md"
+        ],
+        "similarities": {
+          "modelcontextprotocol_io_specification_2024-11-05_architecture.md <-> modelcontextprotocol_io_specification_2025-06-18_architecture_index.md": 0.8671875
+        },
+        "method": "minhash",
+        "threshold": 0.85
+      },
+      {
+        "group_id": 4,
+        "files": [
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_overview_index.md",
+          "/Users/harekrishna/Documents/miraki-labs-rag-assignment/data/mcp_docs_crawled/modelcontextprotocol_io_.md"
+        ],
+        "similarities": {
+          "modelcontextprotocol_io_.md <-> modelcontextprotocol_io_overview_index.md": 1.0
+        },
+        "method": "minhash",
+        "threshold": 0.85
+      }
+    ],
+    "similarity_distribution": {
+      "mean": 0.03481443612948138,
+      "median": 0.0234375,
+      "std": 0.03960566669294956,
+      "min": 0.0,
+      "max": 1.0,
+      "percentiles": {
+        "25th": 0.0078125,
+        "50th": 0.0234375,
+        "75th": 0.046875,
+        "90th": 0.078125,
+        "95th": 0.09375
+      }
+    }
+  },
+  "file_breakdown": {
+    "by_source_directory": {
+      "mcp_docs_crawled": {
+        "total": 109,
+        "selected": 45,
+        "excluded": 64,
+        "reduction_percentage": 58.72
+      },
+      "mcp_python_sdk_filtered": {
+        "total": 121,
+        "selected": 121,
+        "excluded": 0,
+        "reduction_percentage": 0.0
+      }
+    }
+  }
+}

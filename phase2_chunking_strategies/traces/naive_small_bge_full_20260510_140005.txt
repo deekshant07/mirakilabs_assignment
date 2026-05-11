@@ -1,0 +1,44 @@
+Index Chunking Strategy
+==================================================
+Strategy: naive_small
+Embedder: bge
+Mode: FULL (all files)
+Loading deduplication manifest...
+   Total files in manifest: 166
+   Deduplication reduction: 27.83%
+FULL MODE: Processing all deduplicated files
+Files to process: 166
+
+======================================================================
+INDEXING STRATEGY: Naive Small (200w/25)
+EMBEDDER: BGE-large-en-v1.5 (FastEmbed)
+======================================================================
+Using FastEmbed embedder: BGE-large-en-v1.5 (FastEmbed) (1024d, 512 max tokens)
+Creating Chunking Pipeline...
+Strategy: Naive Small (200w/25)
+Embedder: BGE-large-en-v1.5 (FastEmbed)
+Dimensions: 1024
+Collection: chunking_naive_small
+Batch Size: 32
+Qdrant Timeout: 60s
+Creating Qdrant collection: chunking_naive_small...
+Qdrant collection created: chunking_naive_small
+Connecting pipeline components...
+Pipeline created for strategy: Naive Small (200w/25)
+Ready to index documents!
+
+Starting indexing...
+Files to process: 166
+
+Token Limit Check: All 664 chunks within 512 token limit
+   Max chunk: 314 tokens | Avg: 236 tokens
+
+Indexing completed!
+Processing time: 564.29 seconds
+Documents written: 664
+Avg time per file: 3.40 seconds
+
+Collection created: chunking_naive_small
+   Ready for RAG queries!
+
+Strategy indexed successfully!

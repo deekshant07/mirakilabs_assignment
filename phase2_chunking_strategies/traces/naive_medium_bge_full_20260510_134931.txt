@@ -1,0 +1,53 @@
+Index Chunking Strategy
+==================================================
+Strategy: naive_medium
+Embedder: bge
+Mode: FULL (all files)
+Loading deduplication manifest...
+   Total files in manifest: 166
+   Deduplication reduction: 27.83%
+FULL MODE: Processing all deduplicated files
+Files to process: 166
+
+======================================================================
+INDEXING STRATEGY: Naive Medium (400w/50)
+EMBEDDER: BGE-large-en-v1.5 (FastEmbed)
+======================================================================
+Using FastEmbed embedder: BGE-large-en-v1.5 (FastEmbed) (1024d, 512 max tokens)
+Creating Chunking Pipeline...
+Strategy: Naive Medium (400w/50)
+Embedder: BGE-large-en-v1.5 (FastEmbed)
+Dimensions: 1024
+Collection: chunking_naive_medium
+Batch Size: 32
+Qdrant Timeout: 60s
+Creating Qdrant collection: chunking_naive_medium...
+Qdrant collection created: chunking_naive_medium
+Connecting pipeline components...
+Pipeline created for strategy: Naive Medium (400w/50)
+Ready to index documents!
+
+Starting indexing...
+Files to process: 166
+
+TOKEN TRUNCATION WARNING - Naive Medium (400w/50)
+   =======================================================
+   Embedding model limit: 512 tokens (BGE-large-en-v1.5 (FastEmbed))
+   
+   Chunks exceeding limit: 215/376 (57.2%)
+   Total tokens truncated: ~4708
+   Largest chunk: ~586 tokens (exceeds by ~74)
+   Average chunk: ~411 tokens
+   
+   Impact: Content beyond 512 tokens will NOT be embedded.
+   =======================================================
+
+Indexing completed!
+Processing time: 347.53 seconds
+Documents written: 376
+Avg time per file: 2.09 seconds
+
+Collection created: chunking_naive_medium
+   Ready for RAG queries!
+
+Strategy indexed successfully!

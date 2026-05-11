@@ -1,0 +1,44 @@
+Index Chunking Strategy
+==================================================
+Strategy: ast_code
+Embedder: voyage
+Mode: FULL (all files)
+Loading deduplication manifest...
+   Total files in manifest: 166
+   Deduplication reduction: 27.83%
+FULL MODE: Processing all deduplicated files
+Files to process: 166
+
+======================================================================
+INDEXING STRATEGY: AST Code (2048c/400w)
+EMBEDDER: Voyage-4-lite (API)
+======================================================================
+Using Voyage embedder: voyage-4-lite (2048d, 32000 max tokens)
+Creating Chunking Pipeline...
+Strategy: AST Code (2048c/400w)
+Embedder: Voyage-4-lite (API)
+Dimensions: 2048
+Collection: chunking_ast_code_voyage
+Batch Size: 32
+Qdrant Timeout: 120s
+Creating Qdrant collection: chunking_ast_code_voyage...
+Qdrant collection created: chunking_ast_code_voyage
+Connecting pipeline components...
+Pipeline created for strategy: AST Code (2048c/400w)
+Ready to index documents!
+
+Starting indexing...
+Files to process: 166
+
+Token Limit Check: All 463 chunks within 32000 token limit
+   Max chunk: 4209 tokens | Avg: 309 tokens
+
+Indexing completed!
+Processing time: 60.92 seconds
+Documents written: 463
+Avg time per file: 0.37 seconds
+
+Collection created: chunking_ast_code_voyage
+   Ready for RAG queries!
+
+Strategy indexed successfully!
