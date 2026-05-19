@@ -1,165 +1,235 @@
-# Hybrid Retrieval
+# Hybrid Retrieval and Reranking Evaluation
 
-This week explores retrieval techniques beyond basic vector search: hybrid retrieval (dense + sparse) and reranking. You will run two techniques, evaluate them head-to-head, and pick a winner with evidence.
+This project implements and evaluates a retrieval pipeline for a RAG system using hybrid retrieval and reranking. The goal is to compare two retrieval strategies and identify which one produces better answer quality based on pairwise evaluation.
 
----
+## Objective
 
-## Module 8: Retrieval Foundations
+The objective of this assignment is to evaluate whether adding a reranking step improves retrieval quality in a hybrid search pipeline.
 
-### Lesson 3.1: Week 3 Intro + Vector DB Internals
+Two retrieval approaches are compared:
 
-| Lesson | Title | Type |
-|--------|-------|------|
-| 3.1a | Week 3 Intro + Vector DB Intro | Watch |
-| 3.1b | Vector DB Internals | Read |
+1. **Hybrid Retrieval without Reranking**
+   - Dense retrieval + sparse retrieval
+   - Reciprocal Rank Fusion (RRF)
+   - Top results passed directly to the LLM
 
-### Lesson 3.2: Dense, Sparse, Hybrid Retrieval
+2. **Hybrid Retrieval with Voyage Reranking**
+   - Dense retrieval + sparse retrieval
+   - Reciprocal Rank Fusion (RRF)
+   - Voyage reranker applied before sending results to the LLM
 
-| Lesson | Title | Type |
-|--------|-------|------|
-| 3.2a | Dense, Sparse, Hybrid + RRF | Watch |
-| 3.2b | Hybrid Retrieval Reference | Read |
-
-### Lesson 3.3: Reranking
-
-| Lesson | Title | Type |
-|--------|-------|------|
-| 3.3a | Reranking | Watch |
-| 3.3b | Reranking Reference | Read |
-
-### Lesson 3.4: Baseline Experiments
-
-| Lesson | Title | Type |
-|--------|-------|------|
-| 3.4a | Hybrid Retrieval Code Walkthrough | Watch |
-| 3.4b | Hybrid How-to Guide | Read |
-| 3.4c | Pairwise Evaluation Concepts | Watch |
-| 3.4d | Pairwise Evaluation Code Walkthrough | Watch |
-| 3.4e | Evaluation Guide | Read |
-
-#### Lesson 3.4a — Indexing and Baseline Experiment Commands
-
-```bash
-# Index documents (test mode — 10 files, quick verification)
-python phase3_retrieval/indexing/02_index_documents.py --test
-
-# Index documents (full mode — all deduplicated files)
-python phase3_retrieval/indexing/02_index_documents.py --full
-
-# Technique 1a: Hybrid retrieval (no reranking)
-python phase3_retrieval/experiments/01a_generate_hybrid_no_rerank_results.py
-
-# Technique 1b: Hybrid retrieval + Voyage reranking
-python phase3_retrieval/experiments/01b_generate_hybrid_results.py
-```
-
-#### Lesson 3.4d — Evaluation Commands
-
-```bash
-# Run pairwise evaluation (Technique 1a vs 1b)
-python phase3_retrieval/experiments/04_evaluate_retrieval.py \
-    phase3_retrieval/rag_results/technique1a_hybrid_no_rerank_*.json \
-    phase3_retrieval/rag_results/technique1b_hybrid_voyage_*.json
-
-# View results interactively
-streamlit run phase3_retrieval/experiments/05_pairwise_eval_viewer.py
-```
+The final comparison is done using pairwise evaluation outputs.
 
 ---
 
-## Module 10: Analysis & Capstone
-
-### Lesson 3.7: Analysis & Framework
-
-| Lesson | Title | Type |
-|--------|-------|------|
-| 3.7a | CAL Tradeoff Analysis | Read |
-| 3.7b | Retrieval Strategy Framework | Read |
-
-### Lesson 3.8: Capstone
-
-| Lesson | Title | Type |
-|--------|-------|------|
-| 3.8 | Capstone: Retrieval Optimization | Read |
-
-#### Capstone Submission Tools
-
-Your submission guidelines and pre-submission validation script are in the `capstone/` folder at the repo root:
-
-- **Guidelines:** [`capstone/week3_submission_guidelines.md`](../capstone/week3_submission_guidelines.md) — full step-by-step walkthrough of what to submit
-- **Prequalify script:** [`capstone/week3_prequalify.py`](../capstone/week3_prequalify.py) — run this before submitting to catch structural issues, bloat, and secrets
-
-Copy the prequalify script into your capstone project's `week-3/` directory and run:
-
-```bash
-uv run python week-3/prequalify.py
-```
-
-### Lesson 3.9: Bonus
-
-| Lesson | Title | Type |
-|--------|-------|------|
-| 3.9 | Bonus: Reranker Selection | Read |
-
----
-
-## Reference
-
-### Retrieval Techniques
+## Retrieval Techniques
 
 | Technique | Description | Pipeline |
-|-----------|-------------|----------|
-| **1a: Hybrid** | Dense + Sparse with RRF fusion | Query → Dense(100) + Sparse(100) → RRF(10) → LLM |
-| **1b: Hybrid + Rerank** | Adds Voyage reranking | Query → Dense(100) + Sparse(100) → RRF(50) → Rerank(10) → LLM |
+|----------|-------------|----------|
+| Hybrid Retrieval | Combines dense and sparse retrieval using RRF | Query → Dense Retrieval + Sparse Retrieval → RRF → LLM |
+| Hybrid + Reranking | Adds a reranking step after hybrid retrieval | Query → Dense Retrieval + Sparse Retrieval → RRF → Reranker → LLM |
 
-### Qdrant Collections
+---
 
-| Collection | Contents | Created By |
-|------------|----------|------------|
-| `hybrid_index` | AST-chunked documents with dense + sparse vectors (~689 chunks) | `indexing/02_index_documents.py` |
+## System Architecture
 
-### Models Used
+The retrieval system is organized into the following stages:
 
-| Component | Model |
-|-----------|-------|
-| Dense Embeddings | Voyage-4-lite (2048d) |
-| Sparse Embeddings | Qdrant/BM25 |
+1. **Document Indexing**
+   - Documents are chunked using an AST-based code chunker.
+   - Dense and sparse embeddings are generated.
+   - Indexed chunks are stored in Qdrant.
+
+2. **Hybrid Retrieval**
+   - Dense retrieval captures semantic similarity.
+   - Sparse retrieval captures keyword-level matching.
+   - RRF combines both retrieval results.
+
+3. **Reranking**
+   - Voyage reranker is used to reorder candidate chunks.
+   - The top reranked chunks are passed to the LLM.
+
+4. **Evaluation**
+   - Outputs from both techniques are compared using pairwise evaluation.
+   - Results can be reviewed through an interactive Streamlit viewer.
+
+---
+
+## Models and Tools Used
+
+| Component | Tool / Model |
+|----------|--------------|
+| Vector Database | Qdrant |
+| Dense Embeddings | Voyage-4-lite |
+| Sparse Retrieval | Qdrant BM25 |
 | Reranker | Voyage rerank-2.5 |
 | LLM | Gemini 2.5 Flash |
+| Evaluation UI | Streamlit |
 
-### Directory Structure
+---
 
-```
+## Directory Structure
+
+```text
 phase3_retrieval/
-├── indexing/                   # Document indexing pipeline
+├── indexing/
 │   ├── 01_create_hybrid_pipeline.py
 │   ├── 02_index_documents.py
 │   └── chunkers/
 │       └── ast_code_chunker.py
 │
-├── retrievers/                 # Custom Haystack components
+├── retrievers/
 │   ├── qdrant_hybrid_retriever.py
 │   └── voyage_reranker.py
 │
-├── experiments/                # RAG experiments
+├── experiments/
 │   ├── 01a_generate_hybrid_no_rerank_results.py
 │   ├── 01b_generate_hybrid_results.py
 │   ├── 04_evaluate_retrieval.py
 │   └── 05_pairwise_eval_viewer.py
 │
-├── rag_results/                # Generated results (JSON)
-└── evaluations/                # Evaluation outputs (JSON)
+├── rag_results/
+└── evaluations/
 ```
 
-### Troubleshooting
+---
 
-**"Manifest not found"** — Run Week 2 deduplication first:
+## Setup
+
+Before running the retrieval experiments, ensure the required environment variables and dependencies are configured.
+
+The project expects access to:
+
+- Qdrant
+- Voyage API
+- Gemini API
+
+If document deduplication has not been completed, run the deduplication step first:
+
 ```bash
 python phase2_chunking_strategies/deduplication/01_deduplicate_documents.py
 ```
 
-**"Collection not found" for hybrid_index** — Run indexing first (Lesson 3.4a commands above).
+---
 
-**Qdrant DNS issues** — See [root README troubleshooting](../README.md#troubleshooting).
+## Indexing Documents
 
-**"Questions file not found"** — Ensure `artifacts/human_eval_questions.json` exists.
+To verify indexing on a small subset of files:
+
+```bash
+python phase3_retrieval/indexing/02_index_documents.py --test
+```
+
+To index the full deduplicated document set:
+
+```bash
+python phase3_retrieval/indexing/02_index_documents.py --full
+```
+
+This creates the `hybrid_index` collection in Qdrant.
+
+---
+
+## Running Retrieval Experiments
+
+### Technique 1a: Hybrid Retrieval without Reranking
+
+```bash
+python phase3_retrieval/experiments/01a_generate_hybrid_no_rerank_results.py
+```
+
+### Technique 1b: Hybrid Retrieval with Voyage Reranking
+
+```bash
+python phase3_retrieval/experiments/01b_generate_hybrid_results.py
+```
+
+The generated outputs are stored in:
+
+```text
+phase3_retrieval/rag_results/
+```
+
+---
+
+## Evaluation
+
+Run pairwise evaluation between the two retrieval techniques:
+
+```bash
+python phase3_retrieval/experiments/04_evaluate_retrieval.py \
+    phase3_retrieval/rag_results/technique1a_hybrid_no_rerank_*.json \
+    phase3_retrieval/rag_results/technique1b_hybrid_voyage_*.json
+```
+
+To inspect the results interactively:
+
+```bash
+streamlit run phase3_retrieval/experiments/05_pairwise_eval_viewer.py
+```
+
+Evaluation outputs are saved in:
+
+```text
+phase3_retrieval/evaluations/
+```
+
+---
+
+## Pre-submission Validation
+
+If required, copy the prequalify script into your assignment directory and run:
+
+```bash
+uv run python week-3/prequalify.py
+```
+
+---
+
+## Expected Outcome
+
+The evaluation compares the quality of responses generated by:
+
+- Hybrid retrieval without reranking
+- Hybrid retrieval with Voyage reranking
+
+The main focus is to determine whether reranking improves answer relevance, grounding, and overall response quality.
+
+---
+
+## Troubleshooting
+
+### Manifest not found
+
+Run the deduplication step first:
+
+```bash
+python phase2_chunking_strategies/deduplication/01_deduplicate_documents.py
+```
+
+### Qdrant collection not found
+
+Run the indexing script before executing retrieval experiments:
+
+```bash
+python phase3_retrieval/indexing/02_index_documents.py --full
+```
+
+### Questions file not found
+
+Ensure the following file exists:
+
+```text
+artifacts/human_eval_questions.json
+```
+
+### Qdrant DNS issues
+
+Check the Qdrant connection configuration and verify that the Qdrant service is reachable.
+
+---
+
+## Summary
+
+This project demonstrates how hybrid retrieval and reranking can be evaluated in a RAG pipeline. The implementation compares a baseline hybrid retrieval approach against a reranked retrieval approach and uses pairwise evaluation to select the better-performing strategy.
+
