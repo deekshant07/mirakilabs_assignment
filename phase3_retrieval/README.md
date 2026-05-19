@@ -176,14 +176,6 @@ phase3_retrieval/evaluations/
 
 ---
 
-## Pre-submission Validation
-
-If required, copy the prequalify script into your assignment directory and run:
-
-```bash
-uv run python week-3/prequalify.py
-```
-
 ---
 
 ## Expected Outcome
